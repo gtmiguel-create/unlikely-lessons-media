@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-29",
+  "topic": "Moral luck (Bernard Williams and Thomas Nagel; Kneer & Machery, Cognition 2019)",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Two drivers run the same red light.",
+      "accent": "Only one is called a killer.",
+      "sub": "Philosophers call it moral luck."
+    },
+    {
+      "type": "text",
+      "kicker": "Same mistake. Different street.",
+      "body": "Driver A runs a red light. A child is crossing, and the child dies.\n\nDriver B runs a red light just as carelessly. No one is crossing. He drives home and forgets about it."
+    },
+    {
+      "type": "diagram",
+      "kicker": "The only difference was chance.",
+      "script": "diagram.py",
+      "body": "Neither driver chose whether a child would be there. Yet that is what we judge them on."
+    },
+    {
+      "type": "text",
+      "kicker": "Philosophers gave it a name.",
+      "body": "In the 1970s, Bernard Williams and Thomas Nagel wrote about moral luck: when we praise or blame people for things that depended on chance.\n\nBoth of their essays were simply called \"Moral Luck\"."
+    },
+    {
+      "type": "text",
+      "kicker": "It breaks a rule we believe in.",
+      "body": "Most of us agree that people should only be judged for what they control. Philosophers call it the control principle.\n\nBut luck shapes how things turn out, the situations we land in, even who we become."
+    },
+    {
+      "type": "text",
+      "kicker": "In 2019, two researchers tested it.",
+      "body": "Markus Kneer and Edouard Machery told people about two careless parents. One child drowned. The other was fine.\n\nSeen one at a time, the unlucky parent got more blame. Seen side by side, most people blamed both equally."
+    },
+    {
+      "type": "text",
+      "kicker": "Except when it came to punishment.",
+      "body": "Even with both cases in front of them, about a third of people still gave the two parents different punishments.\n\nWe can see the logic. Our gut still follows the outcome."
+    },
+    {
+      "type": "moral",
+      "lead": "We often judge people by how things turned out.",
+      "accent": "Judge the choice, not the dice."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time you're quick to blame."
+    }
+  ],
+  "caption": "Moral luck is the puzzle Bernard Williams and Thomas Nagel named in the 1970s: we blame people for outcomes they couldn't control. Two drivers run the same red light, but only one hits a child. In 2019, Markus Kneer and Edouard Machery found that when people see both cases side by side, most judge them equally to blame.\n\nShould the unlucky driver be punished more?\n\n#moralluck #thomasnagel #bernardwilliams #moralphilosophy #ethics",
+  "sources": [
+    "https://plato.stanford.edu/Entries/moral-luck/",
+    "https://en.wikipedia.org/wiki/Moral_luck",
+    "https://philpapers.org/archive/KNENLF.pdf"
+  ],
+  "status": "pending"
+}
