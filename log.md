@@ -38,3 +38,4 @@
 - 2026-11-26 | economics | In 1944, prisoners of war launched their own currency. It was repaid in prunes. (POW cigarette economy, R. A. Radford, Economica 1945; the Bully Mark)
 - 2026-11-27 | photography | For decades, one woman decided how skin should look in a photo. Her name was Shirley. (Kodak Shirley cards, Shirley Page, Lorna Roth 2009)
 - 2026-11-28 | technology | In 1880, Alexander Graham Bell made a wireless phone call. It ran on sunlight. (Photophone, Bell and Tainter, Washington 1880)
+- 2026-11-29 | philosophy | Two drivers run the same red light. Only one is called a killer. (Moral luck, Bernard Williams and Thomas Nagel; Kneer & Machery, Cognition 2019)
