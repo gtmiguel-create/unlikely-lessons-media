@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-30",
+  "topic": "Devonian coral growth lines and day length (John W. Wells, Nature 1963; de Winter et al. 2020; lunar recession)",
+  "slides": [
+    {"type": "cover", "title": "Some fossil corals kept a calendar.", "accent": "Their year had 400 days.", "sub": "And nobody counted wrong."},
+    {"type": "text", "kicker": "Astronomers had a prediction.", "body": "The Moon's pull on the oceans acts like a slow brake on Earth's spin. Each day is a tiny bit longer than it used to be.\n\nSo long ago, days were shorter, and a year held more of them. But how could anyone check?"},
+    {"type": "text", "kicker": "A coral grows a little every day.", "body": "In 1963, Cornell geologist John Wells looked closely at fossil corals from New York and Ontario.\n\nTheir outer walls carried fine ridges, likely one per day, grouped into yearly bands. Living corals show about 360 ridges a year."},
+    {"type": "diagram", "kicker": "Then he counted the old ones.", "script": "diagram.py", "body": "Devonian corals usually had about 400 ridges a year. A later shell, from the age of dinosaurs, had 372."},
+    {"type": "text", "kicker": "The rocks agreed with the sky.", "body": "Wells's count matched what astronomers expected from the Moon's slow brake.\n\nA sea creature, dead for almost 400 million years, had kept a more patient record than any human ever could."},
+    {"type": "text", "kicker": "In 2020, a shell sharpened the picture.", "body": "Niels de Winter's team used a laser to read the daily layers of a 70-million-year-old rudist shell from Oman.\n\nIts year had 372 days. Each day lasted about 23 and a half hours."},
+    {"type": "text", "kicker": "The brake is still on.", "body": "Lasers bounced off mirrors left on the Moon show it drifting away by about 3.8 cm a year. As it moves out, Earth's spin slows.\n\nYour days are a little longer than the dinosaurs' were."},
+    {"type": "moral", "lead": "The biggest changes are often too slow to notice in a lifetime.", "accent": "Look for what has been quietly keeping count."},
+    {"type": "cta", "line": "Save this for the next time a day feels too short."}
+  ],
+  "caption": "Fossil corals from the Devonian, almost 400 million years ago, show about 400 daily growth lines per year. In 1963, geologist John Wells used them to show that Earth's days were once shorter, because the Moon's tides slowly brake our planet's spin. In 2020, a 70-million-year-old rudist shell from Oman gave 372 days a year.\n\nWhat else do you think is quietly keeping count?\n\n#fossilcorals #devonian #earthrotation #paleontology #lengthofday",
+  "sources": [
+    "https://www.nature.com/articles/197948a0",
+    "https://priweb.org/blog-post/john-wells-and-coral-geochronometry",
+    "https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/",
+    "https://theconversation.com/the-moon-is-getting-slightly-farther-away-from-the-earth-each-year-a-physicist-explains-why-262106"
+  ],
+  "status": "pending"
+}
