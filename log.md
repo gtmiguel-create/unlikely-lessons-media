@@ -39,3 +39,4 @@
 - 2026-11-27 | photography | For decades, one woman decided how skin should look in a photo. Her name was Shirley. (Kodak Shirley cards, Shirley Page, Lorna Roth 2009)
 - 2026-11-28 | technology | In 1880, Alexander Graham Bell made a wireless phone call. It ran on sunlight. (Photophone, Bell and Tainter, Washington 1880)
 - 2026-11-29 | philosophy | Two drivers run the same red light. Only one is called a killer. (Moral luck, Bernard Williams and Thomas Nagel; Kneer & Machery, Cognition 2019)
+- 2026-11-30 | science | Some fossil corals kept a calendar. Their year had 400 days. (Devonian coral growth lines, John W. Wells, Nature 1963; de Winter et al. 2020 rudist; lunar recession)
