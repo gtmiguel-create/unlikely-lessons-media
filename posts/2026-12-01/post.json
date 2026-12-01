@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "topic": "Bombay in Catherine of Braganza's dowry (Marriage Treaty 1661, Royal Charter 1668, £10 rent, seven islands joined by 1845)",
+  "slides": [
+    {"type": "cover", "title": "In 1661, a king got Mumbai as a wedding gift.", "accent": "Then he rented it out for £10 a year.", "sub": "Nobody thought it was worth much."},
+    {"type": "text", "kicker": "Portugal needed a friend.", "body": "Portugal was at war with Spain and needed a strong ally. So its princess, Catherine of Braganza, was promised to Charles II of England.\n\nThe marriage treaty was signed on 23 June 1661. It came with a huge dowry."},
+    {"type": "text", "kicker": "The dowry list was long.", "body": "Two million Portuguese crowns. The port of Tangier, in North Africa. Trading rights in Brazil and the East Indies.\n\nAnd a small group of islands on India's west coast, then called Bombay."},
+    {"type": "text", "kicker": "Nobody in London was excited.", "body": "Getting the islands was slow. The English only took over the main island in 1665, and several neighbouring islands stayed Portuguese for a while.\n\nAt home, Bombay was seen as a political and financial burden."},
+    {"type": "text", "kicker": "So the king rented it out.", "body": "In March 1668, Charles signed Bombay over to the English East India Company. The rent: £10 a year.\n\nTangier, the prize everyone had talked about, was given up by 1684."},
+    {"type": "diagram", "kicker": "The tenant kept building.", "script": "diagram.py", "body": "Today, those seven islands are one city: Mumbai, India's financial capital."},
+    {"type": "moral", "lead": "The value of something isn't fixed on the day it changes hands.", "accent": "It depends on who is willing to build on it."},
+    {"type": "cta", "line": "Save this for the next time something looks too small to matter."}
+  ],
+  "caption": "Mumbai was once part of a royal dowry. When Catherine of Braganza married Charles II in 1662, the 1661 marriage treaty handed England the islands of Bombay, along with Tangier and two million Portuguese crowns. Charles saw Bombay as a burden and leased it to the East India Company in 1668 for £10 a year. By 1845, its seven islands had been joined into one.\n\nWhat's something that looked small at first and turned out to matter most?\n\n#mumbaihistory #bombay #catherineofbraganza #eastindiacompany #charlesii",
+  "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Bombay_under_British_rule_(1661%E2%80%931947)",
+    "https://en.wikipedia.org/wiki/Marriage_Treaty",
+    "https://www.rct.uk/collection/stories/charles-ii-catherine-of-braganza-and-bombay",
+    "https://www.pepysdiary.com/encyclopedia/6740/",
+    "https://www.cambridge.org/core/books/urbanisation-in-south-asia/mumbai-the-financial-capital-of-india/7662E0C0481C4A5ADC4CE41801B9CBDB"
+  ],
+  "status": "pending"
+}
