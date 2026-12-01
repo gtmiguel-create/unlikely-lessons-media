@@ -40,3 +40,4 @@
 - 2026-11-28 | technology | In 1880, Alexander Graham Bell made a wireless phone call. It ran on sunlight. (Photophone, Bell and Tainter, Washington 1880)
 - 2026-11-29 | philosophy | Two drivers run the same red light. Only one is called a killer. (Moral luck, Bernard Williams and Thomas Nagel; Kneer & Machery, Cognition 2019)
 - 2026-11-30 | science | Some fossil corals kept a calendar. Their year had 400 days. (Devonian coral growth lines, John W. Wells, Nature 1963; de Winter et al. 2020 rudist; lunar recession)
+- 2026-12-01 | history | In 1661, a king got Mumbai as a wedding gift. Then he rented it out for £10 a year. (Catherine of Braganza's dowry, Marriage Treaty 1661, Royal Charter 1668, East India Company)
