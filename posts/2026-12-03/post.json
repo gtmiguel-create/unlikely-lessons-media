@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "topic": "Credem's cheese bank (Parmigiano Reggiano as loan collateral since 1953; HBS case Credem: Banking on Cheese)",
+  "slides": [
+    {"type": "cover", "title": "In Italy, a bank's vaults are full of cheese.", "accent": "On purpose.", "sub": "Half a million wheels, and counting."},
+    {"type": "text", "kicker": "Parmigiano Reggiano takes its time.", "body": "Each wheel weighs about 36 kg and must age at least 12 months before it can be sold. Many age for two or three years.\n\nBut the milk, the feed and the workers have to be paid now."},
+    {"type": "diagram", "kicker": "The money arrives years late.", "script": "diagram.py", "body": "A cheesemaker's cash sits on the shelves, slowly turning into flavour."},
+    {"type": "text", "kicker": "In 1953, a local bank had an idea.", "body": "Credito Emiliano, or Credem, in northern Italy, began accepting young wheels as collateral for loans.\n\nProducers hand over the cheese. The bank lends them a large share of its value, usually 60 to 80%."},
+    {"type": "text", "kicker": "The vault is a cheese cellar.", "body": "A Credem company ages the wheels in climate-controlled warehouses near Reggio Emilia and Modena, checked by trained inspectors.\n\nToday they hold more than half a million wheels, worth well over €300 million."},
+    {"type": "text", "kicker": "Here, waiting makes the collateral better.", "body": "Most lenders worry their collateral will lose value. This one gains value every month.\n\nIf a borrower can't repay, the bank sells the aged cheese. And because it holds the wheels, it spots cracks or bubbles early."},
+    {"type": "moral", "lead": "Great things often take longer than anyone can afford to wait.", "accent": "Find the people willing to wait with you."},
+    {"type": "cta", "line": "Save this for the next time patience feels expensive."}
+  ],
+  "caption": "In Italy, a wheel of Parmigiano Reggiano can back a bank loan. Since 1953, the regional bank Credem (Credito Emiliano) has lent cheesemakers part of their cheese's value while it ages in climate-controlled warehouses, which now hold more than half a million wheels. Unlike most collateral, it gets more valuable every month.\n\nWhat's something in your life that only gets better with time?\n\n#parmigianoreggiano #credem #cheesebank #italianfood #economichistory",
+  "sources": [
+    "https://www.library.hbs.edu/working-knowledge/a-bank-that-takes-parmesan-as-collateral-the-cheese-stands-a-loan",
+    "https://www.euronews.com/2026/08/11/extreme-heat-strains-italys-cheese-banks-where-parmigiano-backs-farm-loans",
+    "https://blogs.loc.gov/law/2024/10/when-loans-become-cheesy/"
+  ],
+  "status": "pending"
+}
