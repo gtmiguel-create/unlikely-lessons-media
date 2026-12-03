@@ -42,3 +42,4 @@
 - 2026-11-30 | science | Some fossil corals kept a calendar. Their year had 400 days. (Devonian coral growth lines, John W. Wells, Nature 1963; de Winter et al. 2020 rudist; lunar recession)
 - 2026-12-01 | history | In 1661, a king got Mumbai as a wedding gift. Then he rented it out for £10 a year. (Catherine of Braganza's dowry, Marriage Treaty 1661, Royal Charter 1668, East India Company)
 - 2026-12-02 | psychology | Why do so many diets start on a Monday? Three researchers went looking. (Fresh start effect, Dai, Milkman & Riis 2014; Beshears et al. 2021 retirement saving)
+- 2026-12-03 | economics | In Italy, a bank's vaults are full of cheese. On purpose. (Credem, Parmigiano Reggiano as loan collateral since 1953; HBS case Banking on Cheese)
