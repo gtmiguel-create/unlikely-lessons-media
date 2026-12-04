@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "topic": "Fox Talbot's latticed window negative, Lacock Abbey, August 1835",
+  "slides": [
+    {"type": "cover", "title": "The oldest photo negative we have shows a window.", "accent": "Shot from inside.", "sub": "Like half the photos on your phone."},
+    {"type": "text", "kicker": "It started with bad drawings.", "body": "In October 1833, on his honeymoon at Lake Como, William Henry Fox Talbot tried to sketch the view. His drawings were hopeless.\n\nSo he began to wonder: could light draw the picture for him?"},
+    {"type": "text", "kicker": "His wife called them \"mousetraps\".", "body": "Back home at Lacock Abbey, Talbot coated paper with salt and silver nitrate and put it inside small wooden boxes.\n\nHe left them around the house for hours at a time. Constance gave them the name."},
+    {"type": "diagram", "kicker": "Bright window, dark room.", "script": "diagram.py", "body": "The exposure may have lasted hours. The paper only darkened where strong light hit it. So the window came out, reversed, and the room vanished."},
+    {"type": "text", "kicker": "About one inch square.", "body": "On the back, Talbot wrote \"Latticed Window, August 1835\", and that, when it was new, its 200 or so panes could be counted with a lens.\n\nIt is the oldest known surviving negative."},
+    {"type": "text", "kicker": "Then he put it away.", "body": "Talbot got busy with other work. In January 1839, news came from Paris: Louis Daguerre was capturing camera images on metal plates.\n\nThat same month, Talbot rushed his own process to the Royal Society."},
+    {"type": "text", "kicker": "His idea outlived the race.", "body": "Each daguerreotype was a one-off. Talbot's paper negative could print copy after copy.\n\nFilm photography ran on that same negative-to-print idea for more than a century."},
+    {"type": "moral", "lead": "A first version only has to prove something is possible.", "accent": "But it only counts once you show it."},
+    {"type": "cta", "line": "Save this for the next time your first draft feels too small."}
+  ],
+  "caption": "The oldest surviving photographic negative is a tiny picture of a window. William Henry Fox Talbot made it at Lacock Abbey in August 1835, with a small \"mousetrap\" camera and paper coated in silver salts. Then he set it aside, until Daguerre's news in 1839 sent him racing to the Royal Society.\n\nWhat's a first attempt of yours that you never showed anyone?\n\n#foxtalbot #lacockabbey #photographyhistory #oldestphotograph #calotype",
+  "sources": [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co17291/windows-from-inside-south-gallery-lacock-abbey-photograph-paper-negative",
+    "https://edinphoto.org.uk/1_P/1_photographers_talbot_smm_latticed_window.htm",
+    "https://blog.scienceandmediamuseum.org.uk/the-birth-of-photography-30th-birthday-countdown/",
+    "https://www.vam.ac.uk/articles/fox-talbots-cameras",
+    "https://www.metmuseum.org/toah/works-of-art/1997.382.1",
+    "https://www.metmuseum.org/fr/essays/william-henry-fox-talbot-1800-1877-and-the-invention-of-photography"
+  ],
+  "status": "pending"
+}
