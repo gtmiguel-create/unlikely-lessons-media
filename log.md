@@ -44,3 +44,4 @@
 - 2026-12-02 | psychology | Why do so many diets start on a Monday? Three researchers went looking. (Fresh start effect, Dai, Milkman & Riis 2014; Beshears et al. 2021 retirement saving)
 - 2026-12-03 | economics | In Italy, a bank's vaults are full of cheese. On purpose. (Credem, Parmigiano Reggiano as loan collateral since 1953; HBS case Banking on Cheese)
 - 2026-12-04 | photography | The oldest photo negative we have shows a window. Shot from inside. (Fox Talbot, Latticed Window, Lacock Abbey, August 1835; mousetrap cameras; Daguerre 1839)
+- 2026-12-05 | technology | A man kept losing the road on foggy nights. So he gave the road eyes. (Cat's eyes, Percy Shaw, Halifax, patent 1934; Richard Hollins Murray's lens; WWII blackout)
