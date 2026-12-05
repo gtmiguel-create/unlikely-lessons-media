@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "topic": "Cat's eyes road studs, Percy Shaw, Halifax, patent 1934",
+  "slides": [
+    {"type": "cover", "title": "A man kept losing the road on foggy nights.", "accent": "So he gave the road eyes.", "sub": "You drive past them every day."},
+    {"type": "text", "kicker": "Halifax, England. A road with no lights.", "body": "Percy Shaw used to drive home at night between Queensbury and Boothtown. The road had no street lights.\n\nHis only guide was the tram lines. Polished by passing trams, they caught his headlights and shone \"like twin silver ribbons\"."},
+    {"type": "text", "kicker": "Then, a cat on a fence.", "body": "As the story goes, one foggy night a cat's eyes flashed out of the dark at him.\n\nLight went in, and came straight back to the driver. Shaw wondered: what if the road could do that?"},
+    {"type": "diagram", "kicker": "Eyes that wash themselves.", "script": "diagram.py", "body": "Glass lenses sit in a rubber pad. When a tyre rolls over, the rubber is pushed down and wipes the glass, helped by rainwater that collects below."},
+    {"type": "text", "kicker": "Patented in 1934. Then, slow sales.", "body": "Shaw built on a reflecting lens that an accountant, Richard Hollins Murray, had patented years before for signs.\n\nShaw set up a company in 1935. But road builders and the government were hard to convince."},
+    {"type": "text", "kicker": "Then the lights went out.", "body": "In the Second World War, Britain was blacked out at night. Car headlights were partly covered.\n\nSuddenly, a road that marked itself made sense. Shaw's small workshop got orders for 40,000 cat's eyes a week."},
+    {"type": "text", "kicker": "He barely changed his life.", "body": "Shaw lived in the same Halifax house from the age of two until he died in 1976. His factory was built around his favourite tree.\n\nThe company went on to make more than a million road studs a year."},
+    {"type": "moral", "lead": "Many great ideas aren't brand new.", "accent": "They're old ideas, moved to the place where people are already looking."},
+    {"type": "cta", "line": "Save this for the next time you think you need something new."}
+  ],
+  "caption": "Cat's eyes, the little reflectors down the middle of the road, were patented in 1934 by Percy Shaw of Halifax. He was inspired by shiny tram lines and, the story goes, a cat on a fence. They clean themselves with rainwater, and it took the wartime blackout for anyone to want them.\n\nWhich everyday object do you think deserves more credit?\n\n#percyshaw #catseyes #roadsafety #inventionhistory #halifax",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Percy_Shaw",
+    "https://en.wikipedia.org/wiki/Cat%27s_eye_(road)",
+    "https://museums.calderdale.gov.uk/percy-shaw",
+    "https://mylearning.org/stories/percy-shaw-the-inventor-of-catseyes/1327",
+    "https://en.wikipedia.org/wiki/Reflecting_Roadstuds_Ltd",
+    "https://hackaday.com/2025/12/08/the-engineering-that-makes-a-road-cats-eye-self-cleaning"
+  ],
+  "status": "pending"
+}
