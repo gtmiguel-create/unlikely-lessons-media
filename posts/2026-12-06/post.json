@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "topic": "Llívia, Treaty of the Pyrenees 1659, 33 villages, town title 1528, Treaty of Llívia 1660",
+  "slides": [
+    {"type": "cover", "title": "In 1660, Spain handed France 33 villages.", "accent": "One town stayed behind.", "sub": "Because of a single word."},
+    {"type": "text", "kicker": "1659. A peace treaty redraws the map.", "body": "Spain and France ended years of war with the Treaty of the Pyrenees. The mountains would become the border.\n\nSpain gave up Roussillon and the northern part of the Cerdanya valley. In Cerdanya, France was to get the villages."},
+    {"type": "text", "kicker": "Then experts made a list: 33 villages.", "body": "In 1660, a commission named the villages that would pass to France.\n\nRight in the middle of that land sat Llívia. In Roman times it was called Julia Lybica, and for centuries it was the capital of the valley."},
+    {"type": "text", "kicker": "But Llívia wasn't a village.", "body": "Back in 1528, King Charles I of Spain, the Emperor Charles V, had given Llívia the title of \"vila\": a town. One step up from a village.\n\nSpain's negotiators held on to that word. The treaty said villages. A town was not on the list."},
+    {"type": "text", "kicker": "France agreed. With one condition.", "body": "On 12 November 1660, the Treaty of Llívia settled it. Llívia would stay Spanish, as long as it was never fortified.\n\nMore than 360 years later, about 1,500 people live there. Still in Spain. Surrounded by France."},
+    {"type": "diagram", "kicker": "An island of Spain inside France.", "script": "diagram.py", "body": "About 13 km² of Spain. To reach the rest of the country, you drive across roughly 1.6 km of France."},
+    {"type": "text", "kicker": "Even the road became a fight.", "body": "In the 1970s, France put stop signs where its roads crossed the road to Llívia. Locals saw it as a breach of the old free-passage deal, and kept tearing them down.\n\nIn the end, an overpass and a roundabout settled it."},
+    {"type": "moral", "lead": "Agreements are kept by their words, not by what people meant.", "accent": "Someone will always read the small print. Make sure it's you."},
+    {"type": "cta", "line": "Save this for the next time you sign something."}
+  ],
+  "caption": "Llívia is a small Spanish town completely surrounded by France. When the 1659 Treaty of the Pyrenees gave France the villages of northern Cerdanya, Spain argued that Llívia, a town since 1528, was not a village. It stayed Spanish, and it still is, linked to the rest of Spain by a short road across France.\n\nHave you ever won (or lost) an argument over a single word?\n\n#llivia #treatyofthepyrenees #enclave #cerdanya #borderhistory",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ll%C3%ADvia",
+    "https://amp.cnn.com/cnn/travel/article/llivia-spain-france",
+    "https://www.xataka.com/magnet/hay-ciudad-que-se-quedo-espana-palabra-hoy-trozo-territorio-espanol-rodeado-francia",
+    "https://es.hispanopedia.com/wiki/Tratado_de_Llivia"
+  ],
+  "status": "pending"
+}
