@@ -45,3 +45,4 @@
 - 2026-12-03 | economics | In Italy, a bank's vaults are full of cheese. On purpose. (Credem, Parmigiano Reggiano as loan collateral since 1953; HBS case Banking on Cheese)
 - 2026-12-04 | photography | The oldest photo negative we have shows a window. Shot from inside. (Fox Talbot, Latticed Window, Lacock Abbey, August 1835; mousetrap cameras; Daguerre 1839)
 - 2026-12-05 | technology | A man kept losing the road on foggy nights. So he gave the road eyes. (Cat's eyes, Percy Shaw, Halifax, patent 1934; Richard Hollins Murray's lens; WWII blackout)
+- 2026-12-06 | geography | In 1660, Spain handed France 33 villages. One town stayed behind. (Llívia, Treaty of the Pyrenees 1659, town title 1528, Treaty of Llívia 1660)
