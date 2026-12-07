@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "topic": "Locust phase change, Uvarov 1921, Locusta danica/migratoria; serotonin, Anstey et al., Science 2009",
+  "slides": [
+    {"type": "cover", "title": "Some grasshoppers hate company.", "accent": "Crowd them, and they become locusts.", "sub": "Same insect. A different life."},
+    {"type": "text", "kicker": "For years, they were two species.", "body": "Naturalists described two different locusts. One was calm and kept to itself. The other formed huge marching bands, with different colours and even a different body shape.\n\nThey got two names: Locusta danica and Locusta migratoria."},
+    {"type": "text", "kicker": "1921: Boris Uvarov said no.", "body": "Uvarov had studied locusts in the Caucasus before the First World War. He argued they were one species, living in two \"phases\".\n\nBreeding settled it. Typical danica parents produced offspring that looked like migratoria."},
+    {"type": "text", "kicker": "The switch is the crowd.", "body": "Desert locusts show the same trick. Alone, they are green, shy, and avoid each other.\n\nPacked together, they become restless, seek each other out, and change colour. Swarms can hold billions of insects."},
+    {"type": "diagram", "kicker": "The trigger is on the hind legs.", "script": "diagram.py", "body": "Jostling brushes hairs on the back legs. Tickle a lone locust there, and within about two hours it acts like part of a crowd."},
+    {"type": "text", "kicker": "2009: the chemical behind it.", "body": "Teams from Oxford, Cambridge and Sydney found that serotonin roughly tripled in the locusts' nerve cord as they changed.\n\nBlock serotonin, and touch no longer worked. Inject it, and lone locusts turned social with no other locust around."},
+    {"type": "text", "kicker": "Why would an insect do this?", "body": "When food runs short, locusts end up squeezed onto the few green patches left. The crowding flips the switch.\n\nCambridge's Steve Rogers called the swarming phase \"a strategy born of desperation and driven by hunger.\""},
+    {"type": "moral", "lead": "Before you decide what someone is,", "accent": "look at how crowded their world has become."},
+    {"type": "cta", "line": "Save this for the next time a crowd changes you."}
+  ],
+  "caption": "A solitary grasshopper and a swarming locust can be the same insect. In 1921, entomologist Boris Uvarov showed that two \"species\" of locust were one species in two phases. In 2009, a study in Science found that crowding, felt through touch on the hind legs, triples serotonin and turns shy desert locusts into swarm-seekers.\n\nHave you ever noticed a crowd changing how you act?\n\n#locusts #locustswarm #borisuvarov #serotonin #entomology",
+  "sources": [
+    "https://www.cam.ac.uk/research/news/a-brain-chemical-changes-locusts-from-harmless-grasshoppers-to-swarming-pests",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8079285",
+    "https://www.nationalgeographic.com/science/article/the-swarm-maker-molecule-how-serotonin-transforms-solitary-locusts-into-social-ones",
+    "https://courses.washington.edu/ccab/Science-2009-Anstey.pdf"
+  ],
+  "status": "pending"
+}
