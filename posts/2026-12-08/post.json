@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "topic": "Giraffe of 1414 as qilin, Yongle Emperor, Zheng He, Bengal and Malindi; Sally K. Church, Medieval History Journal 2004",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In 1414, a giraffe arrived at the Chinese court.",
+      "accent": "They called it a unicorn.",
+      "sub": "And the emperor didn't argue."
+    },
+    {
+      "type": "text",
+      "kicker": "It came with the treasure fleet.",
+      "body": "Between 1405 and 1433, Admiral Zheng He led seven great voyages across the Indian Ocean for the Ming emperor Yongle.\n\nIn Bengal, his fleet met envoys from Malindi, in today's Kenya. They had brought giraffes."
+    },
+    {
+      "type": "text",
+      "kicker": "20 September 1414.",
+      "body": "The Ming court records note it plainly: an envoy from the king of Bengal presented a giraffe, along with fine horses.\n\nNo one at court had seen anything like it. So they reached for the closest thing they knew."
+    },
+    {
+      "type": "diagram",
+      "kicker": "It looked a lot like a qilin.",
+      "script": "diagram.py",
+      "body": "The qilin was a gentle mythical beast, often compared to the unicorn. The giraffe ticked almost every box."
+    },
+    {
+      "type": "text",
+      "kicker": "The timing was perfect.",
+      "body": "Tradition said a qilin appears when a wise, virtuous ruler is on the throne.\n\nYongle had taken that throne by force, from his own nephew, in 1402. Now courtiers wrote poems hailing the omen."
+    },
+    {
+      "type": "text",
+      "kicker": "The emperor played it cool.",
+      "body": "Officially, he played down the miracle. When a second giraffe came from Malindi in 1415, he gave the credit to his late father's virtue.\n\nBut he had a court artist paint the first one. He didn't do that for his other exotic animals."
+    },
+    {
+      "type": "text",
+      "kicker": "The name stuck.",
+      "body": "The voyages ended in 1433, and China turned inward.\n\nBut in Japanese, the word for giraffe is still kirin. In Korean, it's girin. Both come from qilin."
+    },
+    {
+      "type": "moral",
+      "lead": "Power rarely has to make the claim itself.",
+      "accent": "It only has to let others make it, and not correct them."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time a story feels too convenient."
+    }
+  ],
+  "caption": "In 1414, a giraffe from East Africa reached the Ming court, a gift from the king of Bengal brought back by Zheng He's treasure fleet. Courtiers hailed it as a qilin, the Chinese unicorn said to appear under a virtuous ruler. That suited the Yongle Emperor, who had seized the throne from his nephew. He played down the miracle in public, but had the giraffe painted.\n\nWhat's a story you've seen someone happily let others believe?\n\n#qilin #zhenghe #yongleemperor #minghistory #giraffe",
+  "sources": [
+    "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china",
+    "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/",
+    "https://metmuseum.org/art/collection/search/51649",
+    "https://epress.nus.edu.sg/msl/reign/yong-le/year-12-month-9-day-7",
+    "https://epress.nus.edu.sg/msl/reign/yong-le/year-13-month-11-day-19",
+    "https://www.britannica.com/biography/Yongle/Accession-to-the-throne",
+    "https://en.wikipedia.org/wiki/Qilin"
+  ],
+  "status": "pending"
+}
