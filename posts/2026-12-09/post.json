@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "topic": "Mere urgency effect, Zhu, Yang & Hsee, Journal of Consumer Research 2018; Eisenhower, Evanston 1954",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Researchers offered people three chocolates or five.",
+      "accent": "Then they added a timer.",
+      "sub": "And the worse deal got popular."
+    },
+    {
+      "type": "text",
+      "kicker": "A very simple choice.",
+      "body": "In 2018, Meng Zhu, Yang Yang and Christopher Hsee published a paper in the Journal of Consumer Research.\n\nIn one study, people could do one of two identical tasks. One paid five Hershey's Kisses. The other paid three."
+    },
+    {
+      "type": "diagram",
+      "kicker": "Then the clock started.",
+      "script": "diagram.py",
+      "body": "The smaller prize would expire in ten minutes. The bigger one could wait. Everyone knew exactly what each paid."
+    },
+    {
+      "type": "text",
+      "kicker": "The worse deal more than doubled.",
+      "body": "With no deadlines, few people picked three chocolates over five. With the ten-minute timer, more than twice as many did.\n\nThe researchers called it the mere urgency effect: we lean towards tasks that feel urgent, even when urgency is all they have."
+    },
+    {
+      "type": "text",
+      "kicker": "Busy people fell for it most.",
+      "body": "Across five experiments, the pull of urgency was stronger in people who saw themselves as busy.\n\nOne thing helped: reminding people what each option paid, right at the moment of choosing."
+    },
+    {
+      "type": "text",
+      "kicker": "A president had said it in 1954.",
+      "body": "In Evanston, Illinois, Dwight Eisenhower quoted an unnamed former college president: \"I have two kinds of problems, the urgent and the important. The urgent are not important, and the important are never urgent.\"\n\nHe never drew the grid now named after him."
+    },
+    {
+      "type": "moral",
+      "lead": "A deadline tells you when something ends.",
+      "accent": "It doesn't tell you whether it matters."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time something says \"act now\"."
+    }
+  ],
+  "caption": "The mere urgency effect: in a 2018 study, Meng Zhu, Yang Yang and Christopher Hsee found that people pick an urgent task over a more rewarding one, even when the urgency means nothing. Give the smaller chocolate prize a ten-minute deadline, and more than twice as many people choose it. Eisenhower was already quoting the problem in 1954, long before anyone drew the Eisenhower matrix.\n\nWhat's the fake deadline that gets you every time?\n\n#mereurgencyeffect #eisenhowermatrix #timemanagement #behavioralscience #decisionmaking",
+  "sources": [
+    "https://hub.jhu.edu/2018/05/31/meeting-deadlines-time-management-behaviors",
+    "https://medicalxpress.com/news/2018-06-people-tend-impractical-ineffective-approaches.pdf",
+    "https://customercamp.kit.com/posts/mere-urgency-effect-why-we-buy",
+    "https://bigthinkbusiness.substack.com/p/how-to-think-clearly-when-everything",
+    "https://quoteinvestigator.com/2014/05/09/urgent/",
+    "https://resources.rework.com/libraries/history-of-productivity/history-of-the-eisenhower-matrix"
+  ],
+  "status": "pending"
+}
