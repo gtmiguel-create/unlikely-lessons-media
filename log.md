@@ -48,3 +48,4 @@
 - 2026-12-06 | geography | In 1660, Spain handed France 33 villages. One town stayed behind. (Llívia, Treaty of the Pyrenees 1659, town title 1528, Treaty of Llívia 1660)
 - 2026-12-07 | science | Some grasshoppers hate company. Crowd them, and they become locusts. (Locust phase change, Uvarov 1921; serotonin, Anstey et al., Science 2009)
 - 2026-12-08 | history | In 1414, a giraffe arrived at the Chinese court. They called it a unicorn. (Qilin giraffe, Yongle Emperor, Zheng He, Bengal/Malindi 1414-15; Sally K. Church 2004)
+- 2026-12-09 | psychology | Researchers offered people three chocolates or five. Then they added a timer. (Mere urgency effect, Zhu, Yang & Hsee, JCR 2018; Eisenhower, Evanston 1954)
