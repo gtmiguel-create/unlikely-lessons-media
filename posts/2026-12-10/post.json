@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "topic": "The deadweight loss of Christmas, Joel Waldfogel, AER 1993; Solnick & Hemenway 1996; List & Shogren 1998; Scroogenomics 2009",
+  "slides": [
+    {"type": "cover", "title": "In 1993, an economist did the maths on Christmas presents.", "accent": "They were worth less than they cost.", "sub": "Then other economists checked."},
+    {"type": "text", "kicker": "Two simple questions.", "body": "After the 1992 holidays, Joel Waldfogel surveyed economics students at Yale about the gifts they had just received.\n\nWhat did the giver pay for each one? And what is the least cash you would take instead, not counting sentimental value?"},
+    {"type": "diagram", "kicker": "Value got lost on the way.", "script": "diagram.py", "body": "His estimate: gift-giving destroyed between a tenth and a third of what was spent. Economists call this a deadweight loss."},
+    {"type": "text", "kicker": "Grandparents missed most. Partners, least.", "body": "The further the giver was from the recipient's daily life, the bigger the gap. Aunts, uncles and grandparents lost the most value, and were also the most likely to just give cash.\n\nPartners and friends came closest."},
+    {"type": "text", "kicker": "Billions of dollars, every December.", "body": "Scaled up to American holiday spending, Waldfogel put the loss at roughly $4 billion to $13 billion a year.\n\nIn 2009 he turned the idea into a book with a title that says it all: Scroogenomics."},
+    {"type": "text", "kicker": "Then other economists asked other people.", "body": "In 1996, Sara Solnick and David Hemenway surveyed people around Boston, not just students.\n\nMany said their gifts were worth more than the price: things they wanted, but would never have bought for themselves."},
+    {"type": "text", "kicker": "Then someone offered real money.", "body": "In 1998, John List and Jason Shogren ran an auction where people could actually sell their gifts. On average, they valued them above what the giver had paid.\n\nThe researchers managed to buy only a few things. One was a pair of slippers."},
+    {"type": "moral", "lead": "A gift's value isn't set at the till.", "accent": "It's set by how well you know the person."},
+    {"type": "cta", "line": "Save this for your next gift list."}
+  ],
+  "caption": "The deadweight loss of Christmas: in 1993, economist Joel Waldfogel estimated that holiday gifts destroy between a tenth and a third of what they cost, because givers guess wrong. Grandparents missed most, partners least. Later studies by Solnick and Hemenway, and by List and Shogren, found that people often value their gifts above the price.\n\nWhat's the best gift you'd never have bought for yourself?\n\n#deadweightloss #joelwaldfogel #scroogenomics #giftgiving #behavioraleconomics",
+  "sources": [
+    "https://openeclass.panteion.gr/modules/document/file.php/TMA110/Waldfogel%20Joel%20%281993%29%20--%20The%20Deadweight%20Loss%20of%20Christmas.pdf",
+    "https://www.aeaweb.org/research/did-holiday-gift-giving-just-create-loss",
+    "https://daily.jstor.org/is-christmas-gift-giving-wasteful",
+    "https://www.bruegel.org/blog-post/microeconomics-christmas",
+    "https://www.stlouisfed.org/publications/page-one-economics/2025/dec/economic-guide-giving-perfect-gift",
+    "https://en.wikipedia.org/wiki/Scroogenomics",
+    "https://www.pbs.org/newshour/economy/the-economics-of-wasteful-spending-the-dead-weight-loss-of-christmas"
+  ],
+  "status": "pending"
+}
