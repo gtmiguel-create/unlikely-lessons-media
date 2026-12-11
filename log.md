@@ -50,3 +50,4 @@
 - 2026-12-08 | history | In 1414, a giraffe arrived at the Chinese court. They called it a unicorn. (Qilin giraffe, Yongle Emperor, Zheng He, Bengal/Malindi 1414-15; Sally K. Church 2004)
 - 2026-12-09 | psychology | Researchers offered people three chocolates or five. Then they added a timer. (Mere urgency effect, Zhu, Yang & Hsee, JCR 2018; Eisenhower, Evanston 1954)
 - 2026-12-10 | economics | In 1993, an economist did the maths on Christmas presents. They were worth less than they cost. (Deadweight loss of Christmas, Waldfogel AER 1993; Solnick & Hemenway 1996; List & Shogren 1998; Scroogenomics 2009)
+- 2026-12-11 | photography | In 1915, a director left half an actor's face in the dark. His partner feared it would halve the price. (Rembrandt lighting, Cecil B. DeMille, The Warrens of Virginia, Samuel Goldfish/Goldwyn)
