@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "topic": "Rembrandt lighting, Cecil B. DeMille, The Warrens of Virginia 1915, Samuel Goldfish (Goldwyn), Wilfred Buckland",
+  "slides": [
+    {"type": "cover", "title": "In 1915, a director left half an actor's face in the dark.", "accent": "His partner feared it would halve the price.", "sub": "One word changed his mind."},
+    {"type": "text", "kicker": "A Civil War drama. A borrowed light.", "body": "Cecil B. DeMille was filming The Warrens of Virginia, based on a play by his brother William.\n\nWith Wilfred Buckland, a designer who came from Broadway producer David Belasco, he tried out lighting instruments borrowed from a Los Angeles opera house."},
+    {"type": "text", "kicker": "Shadows where shadows would fall.", "body": "Instead of lighting everything evenly, DeMille let the light come from one side, like a lamp or a window would.\n\nHis aim, as he later wrote, was to make shadows where shadows would appear in nature. In one scene, only half an actor's face was lit."},
+    {"type": "text", "kicker": "Then his partner saw it, and panicked.", "body": "Samuel Goldfish, the business partner who would later call himself Samuel Goldwyn, sent DeMille a worried telegram.\n\nIf cinemas were shown only half an actor's face, he warned, they would pay only half the price."},
+    {"type": "diagram", "kicker": "DeMille's answer: Rembrandt lighting.", "script": "diagram.py", "body": "Light from one side and a little above. The shadow side keeps a small triangle of light under the eye."},
+    {"type": "text", "kicker": "\"For that, they'll pay double.\"", "body": "As DeMille told the story, Goldfish's reply was pure relief: for Rembrandt lighting, the exhibitors would pay double.\n\nThe shadows stayed. The name stuck, and portrait photographers still learn it today."},
+    {"type": "moral", "lead": "The same choice can look like a mistake or like mastery.", "accent": "Often the difference is the name you give it."},
+    {"type": "cta", "line": "Save this for the next time you defend a bold idea."}
+  ],
+  "caption": "Rembrandt lighting, the portrait setup with a small triangle of light under one eye, got its name in early Hollywood. In 1915, while Cecil B. DeMille was filming The Warrens of Virginia, his partner Samuel Goldfish (later Goldwyn) feared that half-lit faces would halve the film's price. DeMille called it Rembrandt lighting, and the answer came back: for that, they'd pay double.\n\nWhat's something you only started to appreciate once it had a name?\n\n#rembrandtlighting #cecilbdemille #samuelgoldwyn #silentfilm #portraitlighting",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rembrandt_lighting",
+    "https://www.cecilbdemille.com/legacy/",
+    "https://time.com/archive/6829152/hollywood-epic-maker/",
+    "https://petapixel.com/rembrandt-lighting/",
+    "https://www.cecilbdemille.com/?p=3835",
+    "https://en.wikipedia.org/wiki/Wilfred_Buckland",
+    "https://theasc.com/magazine/aug04/artist/page1.html",
+    "https://www.britannica.com/biography/Samuel-Goldwyn"
+  ],
+  "status": "pending"
+}
