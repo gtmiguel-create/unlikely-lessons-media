@@ -51,3 +51,4 @@
 - 2026-12-09 | psychology | Researchers offered people three chocolates or five. Then they added a timer. (Mere urgency effect, Zhu, Yang & Hsee, JCR 2018; Eisenhower, Evanston 1954)
 - 2026-12-10 | economics | In 1993, an economist did the maths on Christmas presents. They were worth less than they cost. (Deadweight loss of Christmas, Waldfogel AER 1993; Solnick & Hemenway 1996; List & Shogren 1998; Scroogenomics 2009)
 - 2026-12-11 | photography | In 1915, a director left half an actor's face in the dark. His partner feared it would halve the price. (Rembrandt lighting, Cecil B. DeMille, The Warrens of Virginia, Samuel Goldfish/Goldwyn)
+- 2026-12-12 | technology | In 1834, two brothers hacked a government network. With gloves and socks. (Blanc twins, Chappe telegraph, Tours-Bordeaux 1834-36, trial at Tours and telegraph law 1837, Standage)
