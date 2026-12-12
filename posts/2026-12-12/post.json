@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "topic": "Blanc twins and the Chappe optical telegraph, Tours-Bordeaux 1834-36, trial at Tours 1837, French telegraph law of 1837",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In 1834, two brothers hacked a government network.",
+      "accent": "With gloves and socks.",
+      "sub": "The network was made of wooden arms."
+    },
+    {
+      "type": "text",
+      "kicker": "Bordeaux always heard the news late.",
+      "body": "Twin brothers François and Louis Blanc traded French government bonds on the Bordeaux exchange.\n\nThe prices were set in Paris, and the news took days to arrive by mail coach. Whoever knew first could win."
+    },
+    {
+      "type": "text",
+      "kicker": "The fastest line in France wasn't for sale.",
+      "body": "France had the Chappe telegraph: a chain of towers with movable wooden arms. Each operator read the signal on the next tower through a telescope and passed it on.\n\nNo horse could keep up. But it was for government use only."
+    },
+    {
+      "type": "text",
+      "kicker": "So they bribed a man in Tours.",
+      "body": "Each day, an accomplice in Paris mailed a parcel to a telegraph operator in Tours. Gloves meant prices were up. Socks meant they were down.\n\nThe operator slipped that news into official government messages heading south."
+    },
+    {
+      "type": "diagram",
+      "kicker": "The trick: a mistake on purpose.",
+      "script": "diagram.py",
+      "body": "He added one wrong signal, then the code for \"error, ignore that\". The official message arrived unchanged. But a watcher in Bordeaux saw the extra signal."
+    },
+    {
+      "type": "text",
+      "kicker": "It worked for about two years.",
+      "body": "In Bordeaux, a former telegraph operator watched the arms through a telescope and passed the signal to the brothers.\n\nIt ended in 1836, when an operator who was in on it fell ill and told a friend. The friend went to the authorities."
+    },
+    {
+      "type": "text",
+      "kicker": "The court had a problem.",
+      "body": "At the trial in Tours in 1837, there was no law against using the network this way. The hack itself went unpunished.\n\nThat same year, France passed a law making it a crime to send signals without permission."
+    },
+    {
+      "type": "moral",
+      "lead": "Every system has a gap between what it checks and what it carries.",
+      "accent": "Someone is always looking at that gap."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time someone says a system is secure."
+    }
+  ],
+  "caption": "Long before computers, twin brothers François and Louis Blanc hacked France's Chappe optical telegraph. From 1834 to 1836, a bribed operator in Tours hid Paris bond prices inside government messages, disguised as transmission errors, so the brothers could trade in Bordeaux ahead of everyone else. Tom Standage has called it the first cyberattack.\n\nWhat's the oldest hack or scam you know of?\n\n#chappetelegraph #semaphore #cybersecurity #frenchhistory #historyoftechnology",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Piratage_du_t%C3%A9l%C3%A9graphe_Chappe",
+    "https://www.schneier.com/blog/archives/2018/05/1834_the_first_.html",
+    "https://artwaste.land/strata/the-error-was-the-message/",
+    "https://www.amusingplanet.com/2019/03/the-worlds-first-cyber-attack-happened.html",
+    "https://nordvpn.com/blog/semaphore-attack-mitm/",
+    "https://www.universalis.fr/encyclopedie/blanc-francois-et-louis/",
+    "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Blanc"
+  ],
+  "status": "pending"
+}
