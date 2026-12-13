@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "topic": "Molyneux's problem: letter to Locke 1688/1693, Essay 2nd ed. 1694, Leibniz vs Berkeley 1709; Held, Sinha et al., Nature Neuroscience 2011, Project Prakash",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In 1688, a man asked a question no one could test.",
+      "accent": "The answer took 323 years.",
+      "sub": "It started with a cube and a ball."
+    },
+    {
+      "type": "text",
+      "kicker": "A letter from Dublin.",
+      "body": "In 1688, the Irish scholar William Molyneux wrote to the philosopher John Locke. His wife had lost her sight in the first year of their marriage.\n\nHe had a question about blindness. Locke never replied."
+    },
+    {
+      "type": "text",
+      "kicker": "Five years later, he asked again.",
+      "body": "Picture a man born blind. By touch, he has learned to tell a cube from a sphere.\n\nOne day, he suddenly gains his sight. Without touching them, could he tell which is which just by looking?"
+    },
+    {
+      "type": "diagram",
+      "kicker": "Same shapes. Two different senses.",
+      "script": "diagram.py",
+      "body": "This time Locke loved it, and printed it in his famous Essay in 1694. Both men said no: the link between feeling and seeing has to be learned."
+    },
+    {
+      "type": "text",
+      "kicker": "The great minds split.",
+      "body": "Leibniz said yes: a shape is a shape, and reason can connect the two.\n\nBerkeley said no in 1709: sight and touch have nothing in common.\n\nFor three centuries, no one could run a clean test."
+    },
+    {
+      "type": "text",
+      "kicker": "Then came a project in India.",
+      "body": "Project Prakash gives sight to children born blind from treatable conditions.\n\nIn 2011, a team led by Richard Held and Pawan Sinha tested five patients, aged 8 to 17, within 48 hours of the surgery that let them see."
+    },
+    {
+      "type": "text",
+      "kicker": "The answer was no. Then yes.",
+      "body": "They felt a shape, then had to pick it out by sight. They did barely better than guessing.\n\nThree were tested again later. With no training, just everyday seeing, they did much better. The link had formed on its own."
+    },
+    {
+      "type": "moral",
+      "lead": "Knowing something one way doesn't mean you know it every way.",
+      "accent": "But the bridge gets built faster than you think."
+    },
+    {
+      "type": "cta",
+      "line": "Send this to someone who loves an old question."
+    }
+  ],
+  "caption": "In 1688, William Molyneux asked John Locke a famous question: if a man born blind suddenly gained his sight, could he tell a cube from a sphere just by looking? Philosophers argued for 323 years. In 2011, a Project Prakash study in India tested it with newly sighted patients, and the answer surprised everyone.\n\nWhat would you have guessed: yes or no?\n\n#molyneuxsproblem #johnlocke #philosophyofmind #perception #neuroscience",
+  "sources": [
+    "https://plato.stanford.edu/entries/molyneux-problem/",
+    "https://en.wikipedia.org/wiki/Molyneux%27s_problem",
+    "https://news.mit.edu/2011/vision-problem-0411",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3485845"
+  ],
+  "status": "pending"
+}
