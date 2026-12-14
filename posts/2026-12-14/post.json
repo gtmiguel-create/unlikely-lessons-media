@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "topic": "Singing / booming sand dunes: Marco Polo at Lop; Andreotti PRL 2004 (mode locking); Vriend, Hunt et al., Caltech, GRL 2007 (waveguide) and Andreotti et al. comment; Dagois-Bohy, Courrech du Pont & Douady, GRL 2012 (grain size, Morocco and Oman); Vriend et al. 2015",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Some desert dunes sing.",
+      "accent": "Physicists still argue why.",
+      "sub": "Marco Polo blamed spirits."
+    },
+    {
+      "type": "text",
+      "kicker": "A desert full of voices.",
+      "body": "Writing about the desert of Lop in the 13th century, Marco Polo described spirits that filled the air with the sound of instruments and drums.\n\nTravellers kept close together and hung bells on their animals, so no one got lost."
+    },
+    {
+      "type": "text",
+      "kicker": "It wasn't spirits. It was sand.",
+      "body": "Only a few dunes around the world do it. When dry sand avalanches down a steep slope, the dune gives off a deep, steady hum.\n\nThe note sits around 100 Hz, in the low range of a cello."
+    },
+    {
+      "type": "diagram",
+      "kicker": "Two teams. Two answers.",
+      "script": "diagram.py",
+      "body": "Is the note made by the sliding grains, or by the layers hidden inside the dune?"
+    },
+    {
+      "type": "text",
+      "kicker": "Paris: listen to the grains.",
+      "body": "In 2004, physicist Bruno Andreotti argued that the vibrations of an avalanche push the falling grains to move partly in step.\n\nIn his view, the note is set by how fast the grains collide."
+    },
+    {
+      "type": "text",
+      "kicker": "Caltech: listen to the dune.",
+      "body": "In 2007, a Caltech team measured booming dunes in the field. Under the loose surface, they found firmer layers.\n\nThe sound, they said, is trapped in that top layer like in a pipe. Its depth sets the note."
+    },
+    {
+      "type": "text",
+      "kicker": "Then came the sieve.",
+      "body": "In 2012, a Paris team ran sand from a dune in Oman down a slope in the lab. Mixed grains made noise. Grains of one size sang one clear note.\n\nCaltech still points to the layers. The question isn't closed."
+    },
+    {
+      "type": "moral",
+      "lead": "When two careful people disagree, don't rush to pick a side.",
+      "accent": "Ask what each of them actually measured."
+    },
+    {
+      "type": "cta",
+      "line": "Send this to someone who loves a good argument."
+    }
+  ],
+  "caption": "Some sand dunes sing: when dry sand avalanches down a steep slope, the whole dune hums a low note around 100 Hz. Marco Polo blamed desert spirits. Physicists in Paris and at Caltech have spent two decades arguing over what sets the note: the sliding grains, or the layers hidden inside the dune.\n\nWhich side would you bet on?\n\n#singingdunes #boomingsand #desert #acoustics #physics",
+  "sources": [
+    "https://dsr.nii.ac.jp/toyobunko/VIII-5-B2-9/V-2/page/0026.html.en",
+    "https://www.smithsonianmag.com/smart-news/why-sand-dunes-deserts-around-world-sing-1-180957071/",
+    "https://pubmed.ncbi.nlm.nih.gov/15601204/",
+    "https://authors.library.caltech.edu/28368",
+    "https://arxiv.org/pdf/0710.1815",
+    "https://physicsworld.com/a/the-troubled-song-of-the-sand-dunes/",
+    "https://news.agu.org/press-release/why-singing-sand-dunes-hum-certain-notes",
+    "https://www.nationalgeographic.com/science/article/121031-singing-sand-dunes-physics-science-whistling",
+    "https://publishing.aip.org/publications/latest-content/physics-of-booming-and-burping-sand-dunes-revealed/"
+  ],
+  "status": "pending"
+}
