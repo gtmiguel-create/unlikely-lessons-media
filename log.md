@@ -53,3 +53,4 @@
 - 2026-12-11 | photography | In 1915, a director left half an actor's face in the dark. His partner feared it would halve the price. (Rembrandt lighting, Cecil B. DeMille, The Warrens of Virginia, Samuel Goldfish/Goldwyn)
 - 2026-12-12 | technology | In 1834, two brothers hacked a government network. With gloves and socks. (Blanc twins, Chappe telegraph, Tours-Bordeaux 1834-36, trial at Tours and telegraph law 1837, Standage)
 - 2026-12-13 | philosophy | In 1688, a man asked a question no one could test. The answer took 323 years. (Molyneux's problem, letter to Locke 1688/1693, Essay 1694, Leibniz vs Berkeley 1709; Held, Sinha et al., Nature Neuroscience 2011, Project Prakash)
+- 2026-12-14 | science | Some desert dunes sing. Physicists still argue why. (Singing/booming dunes, Marco Polo at Lop; Andreotti PRL 2004; Vriend, Hunt et al., Caltech, GRL 2007; Dagois-Bohy, Courrech du Pont & Douady, GRL 2012)
