@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-15",
+  "topic": "First quarantine law, Ragusa/Dubrovnik, 27 July 1377, trentino, Mrkan and Cavtat, Liber Viridis; Blažina Tomić & Blažina 2015",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In 1377, a port feared the plague but couldn't afford to close.",
+      "accent": "So it invented waiting.",
+      "sub": "Thirty days of it."
+    },
+    {
+      "type": "text",
+      "kicker": "A port with a problem.",
+      "body": "Ragusa, today's Dubrovnik, lived off the sea. Ships brought its trade, and much of its food.\n\nBut since 1347, plague had been moving through Europe. Every ship that fed the city could also bring the disease."
+    },
+    {
+      "type": "text",
+      "kicker": "Others chose harsher answers.",
+      "body": "In 1374, Milan ordered its sick out of the city, to live in huts or in the woods until they recovered or died.\n\nRagusa couldn't cut itself off. Without trade, the city wouldn't last."
+    },
+    {
+      "type": "diagram",
+      "kicker": "So it put a pause in between.",
+      "script": "diagram.py",
+      "body": "On 27 July 1377, the Major Council ruled: anyone coming from a plague area must first spend a month outside the city."
+    },
+    {
+      "type": "text",
+      "kicker": "Even if you looked healthy.",
+      "body": "That was the clever part. The rule covered everyone arriving from an infected place, not only the sick.\n\nAnd if a local brought you food without permission? They had to stay there for a month too."
+    },
+    {
+      "type": "text",
+      "kicker": "They didn't know what they were fighting.",
+      "body": "Nobody in 1377 had heard of bacteria. The plague germ was only identified in 1894.\n\nThe rule didn't keep every outbreak away: plague came back in the 1390s. But the city kept its port open, and kept improving the system."
+    },
+    {
+      "type": "text",
+      "kicker": "Then 30 became 40.",
+      "body": "The 30-day wait was called a trentino. As the idea spread to other cities, it grew to 40 days: a quarantino.\n\nNo one knows exactly why. But that's where we got the word quarantine."
+    },
+    {
+      "type": "moral",
+      "lead": "You don't have to fully understand a problem to handle it well.",
+      "accent": "Sometimes it's enough to give it time to show itself."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time you feel rushed to decide."
+    }
+  ],
+  "caption": "The first known quarantine law was passed in Ragusa, today's Dubrovnik, on 27 July 1377. The port lived off trade and couldn't shut itself off from the plague, so anyone arriving from an infected area had to wait a month outside the city first. The 30 days later became 40, quaranta in Italian, and that gave us the word quarantine.\n\nWhen has waiting turned out to be your best decision?\n\n#quarantine #dubrovnik #blackdeath #medievalhistory #etymology",
+  "sources": [
+    "https://www.medievalists.net/2020/03/medieval-origins-quarantine/",
+    "https://history.com/news/quarantine-black-death-medieval",
+    "https://hrcak.srce.hr/file/398280",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3559069",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3559034",
+    "https://www.snopes.com/fact-check/quarantine-etymology/",
+    "https://www.pasteur.fr/en/research-journal/news/alexandre-yersin-man-who-discovered-bacterium-responsible-plague"
+  ],
+  "status": "pending"
+}
