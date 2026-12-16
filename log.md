@@ -55,3 +55,4 @@
 - 2026-12-13 | philosophy | In 1688, a man asked a question no one could test. The answer took 323 years. (Molyneux's problem, letter to Locke 1688/1693, Essay 1694, Leibniz vs Berkeley 1709; Held, Sinha et al., Nature Neuroscience 2011, Project Prakash)
 - 2026-12-14 | science | Some desert dunes sing. Physicists still argue why. (Singing/booming dunes, Marco Polo at Lop; Andreotti PRL 2004; Vriend, Hunt et al., Caltech, GRL 2007; Dagois-Bohy, Courrech du Pont & Douady, GRL 2012)
 - 2026-12-15 | history | In 1377, a port feared the plague but couldn't afford to close. So it invented waiting. (First quarantine law, Ragusa/Dubrovnik, trentino, Mrkan and Cavtat, Liber Viridis)
+- 2026-12-16 | psychology | In 2014, a strike shut down much of London's Tube. Some people got a better commute. (Tube strike February 2014, Larcom, Rauch & Willems, QJE 2017; forced experimentation, map distortion)
