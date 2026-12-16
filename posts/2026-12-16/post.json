@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "topic": "London Tube strike, February 2014; Larcom, Rauch & Willems, The Benefits of Forced Experimentation, QJE 2017",
+  "slides": [
+    {"type": "cover", "title": "In 2014, a strike shut down much of London's Tube.", "accent": "Some people got a better commute.", "sub": "And they kept it."},
+    {"type": "text", "kicker": "Two days of chaos.", "body": "In February 2014, a 48-hour strike closed 171 of the Tube's 270 stations for at least part of the time.\n\nMillions of people were caught up in it, and many had to find another way to work. On the Wednesday morning, it was raining too."},
+    {"type": "text", "kicker": "Every detour left a trace.", "body": "Most journeys were paid for with Oyster cards, each with its own number.\n\nThree economists, Shaun Larcom, Ferdinand Rauch and Tim Willems, got 20 days of anonymous card data. They could see routes before, during and after the strike."},
+    {"type": "text", "kicker": "Then the trains came back.", "body": "Most people returned to their old route. But about one in 20 of the commuters affected did not.\n\nThey had made that trip every working day. It took a strike to show them another way."},
+    {"type": "diagram", "kicker": "The map was part of the problem.", "script": "diagram.py", "body": "The Tube map is built to be easy to read, not to show true distances. Where it distorts them most, more people switched."},
+    {"type": "text", "kicker": "Was it worth it?", "body": "For most commuters, no. They just had two bad days.\n\nBut the switchers kept saving time long after the strike ended. By the authors' estimate, those small daily gains added up to more than all the time lost."},
+    {"type": "moral", "lead": "A routine can feel like the best option", "accent": "just because you stopped checking."},
+    {"type": "cta", "line": "Save this for the next time your plans get cancelled."}
+  ],
+  "caption": "In February 2014, a London Underground strike forced many commuters to change their route to work. When economists looked at the Oyster card data, about one in 20 of those affected never went back to the old one. The Tube map may have played a part: it's easy to read, but it doesn't show real distances.\n\nWhat's something you only discovered because your usual option wasn't available?\n\n#londonunderground #tubemap #behavioraleconomics #commuting #habits",
+  "sources": [
+    "https://ora.ox.ac.uk/objects/uuid:1cbf8499-83eb-4802-9291-5b78e2a3dc95/files/scj82k7877",
+    "https://www.cam.ac.uk/research/news/london-tube-strike-produced-net-economic-benefit",
+    "https://www.ox.ac.uk/node/69553",
+    "https://cepr.org/voxeu/columns/benefits-forced-experimentation-striking-evidence-london-underground-network",
+    "https://cbsnews.com/news/london-tube-strike-forces-millions-of-rain-soaked-commuters-to-find-alternate-routes",
+    "https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/"
+  ],
+  "status": "pending"
+}
