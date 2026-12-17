@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "topic": "URV (Unidade Real de Valor), Plano Real, Brazil, March-July 1994; Arida, Lara Resende, Bacha",
+  "slides": [
+    {"type": "cover", "title": "In 1994, Brazil beat runaway inflation with a currency", "accent": "that didn't exist.", "sub": "No coins. No notes."},
+    {"type": "text", "kicker": "Shoppers raced the sticker man.", "body": "In Brazil's worst years, shops changed their prices constantly. A worker walked the aisles putting new stickers on the food.\n\nCustomers hurried to get there first. Some peeled off the new sticker and paid the old price."},
+    {"type": "text", "kicker": "Five plans had already failed.", "body": "Between 1986 and 1991, governments froze prices. One even froze people's savings.\n\nInflation always came back. Everyone raised prices because they expected everyone else to do the same."},
+    {"type": "text", "kicker": "So they invented a unit.", "body": "In 1984, two economists, Pérsio Arida and André Lara Resende, had proposed another way out. Ten years later, they helped put a version of it to work.\n\nIt was called the URV, the Unit of Real Value. It was worth about one US dollar."},
+    {"type": "diagram", "kicker": "The tag stayed. The money moved.", "script": "diagram.py", "body": "Prices could be listed in URVs, but you still paid in the old currency, at that day's official rate."},
+    {"type": "text", "kicker": "Then they made it real.", "body": "After four months, people were used to prices that stood still. On July 1, 1994, the URV became actual money: the real.\n\nMonthly inflation was about 47% in June. In July it was about 7%. By December, under 2%."},
+    {"type": "text", "kicker": "It wasn't only a trick.", "body": "The plan also came with budget measures, high interest rates and a strong exchange rate.\n\nBut the imaginary currency did something the price freezes never could. It let people get used to stable prices before the new money arrived."},
+    {"type": "moral", "lead": "Some problems last because everyone expects them to.", "accent": "Change the expectation, and the problem loses its grip."},
+    {"type": "cta", "line": "Save this for a problem that keeps coming back."}
+  ],
+  "caption": "In 1994, Brazil ended years of hyperinflation with help from a currency nobody could hold. Prices were listed in URVs, a unit that stayed stable, while people kept paying in the old money. Four months later, the URV became the Brazilian real.\n\nIt took budget measures and high interest rates too, but first people had to get used to prices that stood still.\n\nWhat's a price you remember from years ago that would sound impossible today?\n\n#planoreal #hyperinflation #brazilhistory #economichistory #brazilianreal",
+  "sources": [
+    "https://www.npr.org/sections/money/2010/10/04/130329523/how-fake-money-saved-brazil",
+    "https://www.npr.org/transcripts/130329523",
+    "https://en.wikipedia.org/wiki/Unidade_real_de_valor",
+    "https://www.idealsoftwares.com.br/indices/urv.html",
+    "https://en.wikipedia.org/wiki/Plano_Real",
+    "https://www.folhape.com.br/economia/plano-real/345762/",
+    "https://agenciabrasil.ebc.com.br/economia/noticia/2019-06/plano-real-que-segurou-inflacao-completa-25-anos",
+    "https://blogdoibre.fgv.br/posts/25-anos-do-plano-real",
+    "https://biblioteca.ibge.gov.br/visualizacao/monografias/GEBIS%20-%20RJ/indibge_inpc_ipca/1994_INPC_IPCA_07.pdf",
+    "https://www.politize.com.br/plano-real/"
+  ],
+  "status": "pending"
+}
