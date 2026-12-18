@@ -57,3 +57,4 @@
 - 2026-12-15 | history | In 1377, a port feared the plague but couldn't afford to close. So it invented waiting. (First quarantine law, Ragusa/Dubrovnik, trentino, Mrkan and Cavtat, Liber Viridis)
 - 2026-12-16 | psychology | In 2014, a strike shut down much of London's Tube. Some people got a better commute. (Tube strike February 2014, Larcom, Rauch & Willems, QJE 2017; forced experimentation, map distortion)
 - 2026-12-17 | economics | In 1994, Brazil beat runaway inflation with a currency that didn't exist. (URV, Plano Real, March-July 1994; Arida & Lara Resende, Larida proposal 1984; Bacha; IPCA June 47.43% / July 6.84%)
+- 2026-12-18 | art | In 1917, Britain gave up trying to hide its ships. It painted them louder. (Dazzle camouflage, Norman Wilkinson, Royal Academy 1917; Blodgett MIT 1919; Lovell et al. 2024; Meese & Strong 2025, horizon effect)
