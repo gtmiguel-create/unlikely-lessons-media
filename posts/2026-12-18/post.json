@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "topic": "Dazzle camouflage, Norman Wilkinson 1917, Royal Academy; Blodgett MIT 1919; Lovell, Sharman & Meese 2024; Meese & Strong 2025, horizon effect",
+  "slides": [
+    {"type": "cover", "title": "In 1917, Britain gave up trying to hide its ships.", "accent": "It painted them louder.", "sub": "A century later, scientists checked."},
+    {"type": "text", "kicker": "A ship at sea can't really hide.", "body": "In April 1917, German submarines were sinking nearly eight ships a day. Smoke, sky and a changing sea gave a ship away, whatever colour it was.\n\nNorman Wilkinson, a marine painter serving in the navy reserve, suggested the opposite of hiding."},
+    {"type": "text", "kicker": "Don't hide it. Confuse it.", "body": "A torpedo had to be aimed ahead of its target, using a quick look through a periscope to guess the ship's speed and heading.\n\nWilkinson wanted bold stripes and curves that would break up the ship's shape, so that guess came out wrong."},
+    {"type": "text", "kicker": "Even the king was fooled.", "body": "Artists, many of them women students, designed the patterns in studios at the Royal Academy in London. They tested them on small models seen through a periscope.\n\nKing George V was shown one and asked which way it was heading. He got it badly wrong."},
+    {"type": "text", "kicker": "Thousands of ships. No clear proof.", "body": "By the end of the war, more than 2,000 British ships had been dazzle-painted.\n\nIn 1918, an Admiralty report found no clear evidence that it fooled submarine crews. But sailors felt safer on dazzled ships, so the paint stayed."},
+    {"type": "text", "kicker": "In 1919, a student measured it.", "body": "At MIT, Leo Blodgett painted a model ship and studied it through a periscope.\n\nHe reported that observers misjudged its direction by up to almost 60 degrees. Dazzle seemed to work brilliantly."},
+    {"type": "diagram", "kicker": "Then someone took the paint off.", "script": "diagram.py", "body": "In 2025, Aston University researchers edited the dazzle out of Blodgett's photos. People still misjudged the plain ship, as if it sailed along the horizon."},
+    {"type": "moral", "lead": "Before you credit the clever idea, test the boring explanation.", "accent": "Sometimes it was doing most of the work."},
+    {"type": "cta", "line": "Save this for the next time something works too well."}
+  ],
+  "caption": "In World War I, Britain painted thousands of ships in wild stripes. Dazzle camouflage wasn't meant to hide them, but to confuse a submarine about their course.\n\nA 1919 experiment said it worked brilliantly. In 2025, researchers removed the paint from its photos and found most of the error was still there: people simply see distant ships as sailing along the horizon.\n\nWhat's something you were sure worked, until you tested it?\n\n#dazzlecamouflage #ww1history #navalhistory #visualperception #camouflage",
+  "sources": [
+    "https://royalacademy.org.uk/article/dazzle-ships-and-the-royal-academy",
+    "https://daily.jstor.org/the-camouflage-that-dazzled",
+    "https://en.wikipedia.org/wiki/Norman_Wilkinson_(artist)",
+    "https://www.smithsonianmag.com/history/when-british-wanted-camouflage-their-warships-they-made-them-dazzle-180958657/",
+    "https://www.history.com/news/dazzle-camouflage-world-war-1",
+    "https://publications.aston.ac.uk/id/eprint/47353",
+    "https://gizmodo.com/wwis-famous-dazzle-camouflage-seemed-effective-due-to-unexpected-optical-trick-study-finds-2000577568",
+    "https://abertay.ac.uk/news/2024/new-research-suggests-that-world-war-one-dazzle-camouflage-ships-were-less-effective-than-originally-thought",
+    "https://publications.aston.ac.uk/id/eprint/46991"
+  ],
+  "status": "pending"
+}
