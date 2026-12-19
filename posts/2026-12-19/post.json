@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-19",
+  "topic": "First traffic signal, Westminster, December 1868; John Peake Knight; Saxby & Farmer; gas explosion January 1869; signals return in the 1920s",
+  "slides": [
+    {"type": "cover", "title": "In 1868, London got the world's first traffic light.", "accent": "Within a month, it exploded.", "sub": "Then the idea vanished for half a century."},
+    {"type": "text", "kicker": "Crossing the road could kill you.", "body": "In the 1860s, London's streets were jammed with horses, carriages and carts.\n\nOutside the Houses of Parliament, pedestrians, including MPs hurrying to vote, had to dodge the traffic to get across Bridge Street."},
+    {"type": "text", "kicker": "A railway man had an idea.", "body": "John Peake Knight, a railway engineer from Nottingham, knew how trains were kept apart: with signals.\n\nSo why not put one in the street? Signal makers Saxby & Farmer built it, and it went up in December 1868."},
+    {"type": "diagram", "kicker": "Arms by day. Lamps by night.", "script": "diagram.py", "body": "A policeman turned a crank to move the arms. After dark, a gas lamp showed red for stop and green for caution."},
+    {"type": "text", "kicker": "Then the gas leaked.", "body": "On 2 January 1869, less than a month after it went up, a gas leak made the lamp explode.\n\nThe policeman operating it was badly burned in the face."},
+    {"type": "text", "kicker": "London gave up on it.", "body": "The signal was taken down and never replaced.\n\nTraffic signals only came back to Britain's streets in the 1920s, more than half a century later, this time with electric lights."},
+    {"type": "text", "kicker": "The idea was never the problem.", "body": "Today, traffic lights stand at busy junctions all over the world. Red still means stop, just as it did on that first lamp.\n\nWhat failed in 1869 was the gas, not the signal."},
+    {"type": "moral", "lead": "When a good idea fails, ask what actually broke.", "accent": "Don't throw out the idea with the faulty part."},
+    {"type": "cta", "line": "Save this for the next time a good idea fails on day one."}
+  ],
+  "caption": "The world's first traffic light went up outside the Houses of Parliament in London in December 1868. It was a railway-style semaphore signal with a gas lamp, worked by a policeman.\n\nLess than a month later, a gas leak made it explode. London scrapped it, and traffic lights didn't return to Britain until the 1920s.\n\nHave you ever seen a good idea dropped because of one bad detail?\n\n#trafficlights #victorianlondon #inventionhistory #westminster #londonhistory",
+  "sources": [
+    "https://en.wikipedia.org/wiki/J._P._Knight",
+    "https://en.wikipedia.org/wiki/History_of_traffic_lights",
+    "https://www.smithsonianmag.com/history/when-street-light-first-came-london-disaster-ensued-180970965/",
+    "https://www.jalopnik.com/the-weird-and-explosive-story-of-the-worlds-first-traf-654509143",
+    "https://moneyweek.com/418437/10-december-1868-worlds-first-traffic-lights-erected-in-britain",
+    "https://itv.com/news/london/2018-12-10/150-years-since-the-worlds-first-traffic-light-in-london"
+  ],
+  "status": "pending"
+}
