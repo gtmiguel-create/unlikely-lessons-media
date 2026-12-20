@@ -59,3 +59,4 @@
 - 2026-12-17 | economics | In 1994, Brazil beat runaway inflation with a currency that didn't exist. (URV, Plano Real, March-July 1994; Arida & Lara Resende, Larida proposal 1984; Bacha; IPCA June 47.43% / July 6.84%)
 - 2026-12-18 | art | In 1917, Britain gave up trying to hide its ships. It painted them louder. (Dazzle camouflage, Norman Wilkinson, Royal Academy 1917; Blodgett MIT 1919; Lovell et al. 2024; Meese & Strong 2025, horizon effect)
 - 2026-12-19 | technology | In 1868, London got the world's first traffic light. Within a month, it exploded. (Westminster semaphore signal, J. P. Knight, Saxby & Farmer, gas explosion 2 January 1869, signals back in the 1920s)
+- 2026-12-20 | geography | In 2011, a whole country skipped a Friday. On purpose. (Samoa and the International Date Line, 4 July 1892 twice, 30 December 2011 skipped, Tuilaepa, Tokelau; Kiribati 1995)
