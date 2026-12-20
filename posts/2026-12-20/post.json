@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-20",
+  "topic": "Samoa and the International Date Line: 4 July 1892 lived twice, Friday 30 December 2011 skipped; Tuilaepa Sailele Malielegaoi; Tokelau; Kiribati 1995",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In 2011, a whole country skipped a Friday.",
+      "accent": "On purpose.",
+      "sub": "It wasn't the first time it bent the calendar."
+    },
+    {
+      "type": "text",
+      "kicker": "Samoa sits right next to the date line.",
+      "body": "The International Date Line runs down the Pacific. Cross it, and the date jumps by a full day.\n\nFor 119 years, Samoa sat on the American side, among the last places on Earth to finish each day."
+    },
+    {
+      "type": "text",
+      "kicker": "In 1892, Monday happened twice.",
+      "body": "American traders persuaded King Malietoa Laupepa to switch sides, to keep step with the ships coming in from San Francisco.\n\nTo make the jump, Samoa lived Monday, 4 July 1892, twice."
+    },
+    {
+      "type": "text",
+      "kicker": "A century later, the trade had moved.",
+      "body": "By the 2000s, Samoa's main partners were New Zealand and Australia. But it was almost a whole day behind them.\n\nWhen Samoans were in church on Sunday, their partners were already back at work."
+    },
+    {
+      "type": "text",
+      "kicker": "Two working days a week, gone.",
+      "body": "\"In doing business with New Zealand and Australia, we're losing out on two working days a week,\" said Prime Minister Tuilaepa Sailele Malielegaoi.\n\nSo Samoa decided to jump back."
+    },
+    {
+      "type": "diagram",
+      "kicker": "Thursday, then Saturday.",
+      "script": "diagram.py",
+      "body": "At the end of 29 December 2011, Samoa went straight to Saturday, 31 December. Neighbouring Tokelau did the same."
+    },
+    {
+      "type": "text",
+      "kicker": "Samoa wasn't the only one.",
+      "body": "Kiribati's islands straddled the line, so the two ends of the country were a day apart. Official business could happen on only four days a week.\n\nAt the start of 1995, Kiribati moved the line to run around the whole country."
+    },
+    {
+      "type": "moral",
+      "lead": "The rules you work by were set for the world as it was.",
+      "accent": "When the world moves, you're allowed to move them."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next rule that's outlived its world."
+    }
+  ],
+  "caption": "In 2011, Samoa skipped Friday 30 December entirely. Thursday went straight to Saturday, as the country jumped across the International Date Line to line up with New Zealand and Australia.\n\nIt was undoing a switch from 1892, when American traders talked Samoa into living Monday 4 July twice.\n\nWhat would you do with a day that never happened?\n\n#samoa #internationaldateline #timezones #pacifichistory",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_Samoa",
+    "https://webspace.science.uu.nl/~gent0113/idl/idl_alaska_samoa.htm",
+    "https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm",
+    "https://www.npr.org/sections/thetwo-way/2011/05/09/136142635/samoa-decides-to-leap-international-date-line-into-the-future",
+    "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+    "https://samoanews.com/node/97288",
+    "https://www.rnz.co.nz/international/pacific-news/201742/samoa-to-skip-a-day-tonight",
+    "https://en.wikipedia.org/wiki/Line_Islands"
+  ],
+  "status": "pending"
+}
