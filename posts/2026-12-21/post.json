@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-21",
+  "topic": "Winter solstice vs earliest sunset and latest sunrise: equation of time, solar day up to ~30 s longer than 24 h, axial tilt 23.4°, perihelion 3 January 2027 (USNO, timeanddate, EarthSky)",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Today is the shortest day of the year.",
+      "accent": "The earliest sunset has already passed.",
+      "sub": "And the latest sunrise is still to come."
+    },
+    {
+      "type": "text",
+      "kicker": "You'd expect darkness to peak today.",
+      "body": "In the northern hemisphere, the December solstice has the least daylight of the year.\n\nSo it should also have the earliest sunset and the latest sunrise. It has neither."
+    },
+    {
+      "type": "text",
+      "kicker": "The dates don't line up.",
+      "body": "At about 40°N, the latitude of New York or Madrid, the earliest sunset comes around 8 December.\n\nThe latest sunrise comes around 5 January. The shortest day sits in between."
+    },
+    {
+      "type": "text",
+      "kicker": "Your clock says every day is 24 hours.",
+      "body": "The Sun disagrees. Measured from one solar noon to the next, a day in late December runs up to about 30 seconds longer.\n\nSo solar noon slips a little later on the clock, day after day."
+    },
+    {
+      "type": "diagram",
+      "kicker": "Two curves, out of step.",
+      "script": "diagram.py",
+      "body": "Daylight shrinks until the solstice, but the whole day keeps sliding later. Evenings start brightening first. Mornings keep darkening into January."
+    },
+    {
+      "type": "text",
+      "kicker": "Blame the tilt and the orbit.",
+      "body": "Earth's axis is tilted about 23.4°, and its orbit isn't a perfect circle.\n\nOn 3 January, Earth is at its closest to the Sun, and moving fastest. Both effects stretch the solar day right now."
+    },
+    {
+      "type": "text",
+      "kicker": "Near the equator, the gap gets huge.",
+      "body": "There, the earliest sunset comes in early November, and the latest sunrise in mid-February.\n\nMore than three months apart, with the solstice in the middle."
+    },
+    {
+      "type": "moral",
+      "lead": "Turning points rarely arrive all at once.",
+      "accent": "Some things start getting better while others are still getting worse."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next dark January morning."
+    }
+  ],
+  "caption": "Today, 21 December, is the shortest day of the year in the northern hemisphere. But at mid-latitudes the earliest sunset came about two weeks ago, and the latest sunrise won't arrive until early January.\n\nThe reason is the equation of time: around the solstice, a solar day runs up to about 30 seconds longer than 24 hours, so sunrise and sunset keep drifting later.\n\nHave you noticed your evenings getting lighter already?\n\n#wintersolstice #equationoftime #sunset #sunrise #astronomy",
+  "sources": [
+    "https://aa.usno.navy.mil/faq/rs_solstices",
+    "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+    "https://www.scientificamerican.com/article/the-winter-solstice-has-a-surprising-secret/",
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://www.fox5dc.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives"
+  ],
+  "status": "pending"
+}
