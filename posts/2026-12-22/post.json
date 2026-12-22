@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-22",
+  "topic": "Cadaver Synod, January 897: Stephen VI tries the corpse of Formosus at the Lateran; deacon answers for him; verdict, three fingers, Tiber; Stephen strangled 897; Theodore II annuls, John IX bans trials of the dead (898)",
+  "slides": [
+    {"type": "cover", "title": "In 897, a pope put his predecessor on trial.", "accent": "He had been dead for nine months.", "sub": "The corpse lost."},
+    {"type": "text", "kicker": "Rome, January 897.", "body": "Pope Stephen VI had the body of Pope Formosus dug up and carried into the Lateran basilica.\n\nIt was dressed in papal robes and propped up on a throne. Then the trial began."},
+    {"type": "text", "kicker": "Someone had to answer for him.", "body": "A young deacon was made to stand by the corpse and reply on its behalf.\n\nThe main charge: Formosus had already been bishop of another city, so his election as pope was illegal."},
+    {"type": "text", "kicker": "Guilty.", "body": "His papacy was declared void. Everyone he had ordained lost their standing.\n\nThe three fingers he used to give blessings were cut off. Later, his body was thrown into the Tiber."},
+    {"type": "text", "kicker": "It was never really about the law.", "body": "Rome was split between factions. Stephen's backers, the dukes of Spoleto, were Formosus's enemies.\n\nThe trial was meant to shame his supporters in public, for good."},
+    {"type": "text", "kicker": "Then the crowd turned on the judge.", "body": "Within months, Romans rose against Stephen. He was thrown in prison and strangled that summer.\n\nBy the end of 897, a new pope had cancelled the verdict and reburied Formosus in St Peter's."},
+    {"type": "text", "kicker": "And the Church wrote a new rule.", "body": "In 898, Pope John IX banned putting anyone on trial after death.\n\nThe episode is still remembered by the name it earned: the Cadaver Synod."},
+    {"type": "moral", "lead": "Humiliating someone in public rarely ends the argument.", "accent": "Often it just changes who the crowd is judging."},
+    {"type": "cta", "line": "Save this for the next time someone digs up an old fight."}
+  ],
+  "caption": "In January 897, Pope Stephen VI had the corpse of Pope Formosus dug up, dressed in papal robes and put on trial in Rome. It became known as the Cadaver Synod.\n\nThe dead pope was found guilty. Within months, the crowd turned on the man who judged him.\n\nWhy do you think the trial backfired so fast?\n\n#cadaversynod #medievalhistory #popeformosus #papalhistory",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cadaver_Synod",
+    "https://www.nationalgeographic.com/history/history-magazine/article/vatican-dead-pope-on-trial",
+    "https://daily.jstor.org/the-cadaver-synod-putting-a-dead-pope-on-trial/",
+    "https://mentalfloss.com/article/568322/pope-corpse-trial",
+    "https://en.wikipedia.org/wiki/Pope_Stephen_VI"
+  ],
+  "status": "pending"
+}
