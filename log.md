@@ -61,3 +61,4 @@
 - 2026-12-19 | technology | In 1868, London got the world's first traffic light. Within a month, it exploded. (Westminster semaphore signal, J. P. Knight, Saxby & Farmer, gas explosion 2 January 1869, signals back in the 1920s)
 - 2026-12-20 | geography | In 2011, a whole country skipped a Friday. On purpose. (Samoa and the International Date Line, 4 July 1892 twice, 30 December 2011 skipped, Tuilaepa, Tokelau; Kiribati 1995)
 - 2026-12-21 | science | Today is the shortest day of the year. The earliest sunset has already passed. (Solstice vs earliest sunset/latest sunrise, equation of time, solar day ~30 s longer, axial tilt, perihelion 3 Jan 2027; USNO)
+- 2026-12-22 | history | In 897, a pope put his predecessor on trial. He had been dead for nine months. (Cadaver Synod, Stephen VI and Formosus, Lateran January 897; Theodore II annulment, John IX ban 898)
