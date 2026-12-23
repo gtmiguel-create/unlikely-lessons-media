@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-23",
+  "topic": "The liking gap: Boothby, Cooney, Sandstrom & Clark, Psychological Science 2018 (5-min chats, 2-45 min, UK workshops, 102 Yale suitemates Sept-May); children, Wolf, Nafe & Tomasello, Psychological Science 2021 (261 kids aged 4-11, gap from ~5)",
+  "slides": [
+    {"type": "cover", "title": "After talking to a stranger, you guess how much they liked you.", "accent": "You almost always guess too low.", "sub": "Psychologists call it the liking gap."},
+    {"type": "text", "kicker": "In 2018, psychologists paired up strangers.", "body": "Students sat down for a five-minute chat, with a few ice-breaker questions to get them going.\n\nAfterwards, each one rated how much they liked their partner, and guessed how much their partner liked them."},
+    {"type": "text", "kicker": "The guesses were too low.", "body": "On average, people underestimated how much they were liked. They also underestimated how much the other person had enjoyed the talk.\n\nThe team, led by Erica Boothby, called it the liking gap."},
+    {"type": "diagram", "kicker": "Two minutes or 45, the gap was there.", "script": "diagram.py", "body": "It showed up in the lab, and at workshops for the public in the UK."},
+    {"type": "text", "kicker": "It can last for months.", "body": "The researchers followed 102 first-year Yale students who had been assigned to live together.\n\nThey were asked five times over the school year. Four times, they underestimated how much their housemates liked them. Only in May had the gap closed."},
+    {"type": "text", "kicker": "Why do we get it wrong?", "body": "The researchers suggest that during a conversation, we're busy grading ourselves: what we said, what we should have said, what to say next.\n\nThat inner critic is loud. It can drown out the signs that the other person is having a good time."},
+    {"type": "text", "kicker": "It starts early.", "body": "In 2021, a Duke team paired 261 children aged 4 to 11 with a new partner to build a tower together.\n\nThe gap appeared around age five, and grew wider as the children got older."},
+    {"type": "moral", "lead": "The harshest review of a conversation is usually the one in your own head.", "accent": "The other person probably enjoyed it more than you think."},
+    {"type": "cta", "line": "Save this for the next time you replay a chat at 2am."}
+  ],
+  "caption": "After a conversation with someone new, most people think the other person liked them less than they really did. Psychologists call it the liking gap, and it showed up in the lab, at public workshops and among first-year students sharing student housing, for months.\n\nIt even appears in children from around age five.\n\nWhen did you last replay a conversation and assume it went badly?\n\n#likinggap #socialpsychology #conversation #socialanxiety",
+  "sources": [
+    "https://faculty.wharton.upenn.edu/wp-content/uploads/2020/05/The-Liking-Gap-in-Conversations.pdf",
+    "https://pubmed.ncbi.nlm.nih.gov/30183512/",
+    "https://news.yale.edu/2018/09/04/first-meeting-people-you-more-you-think",
+    "https://www.bps.org.uk/research-digest/liking-gap",
+    "https://www.essex.ac.uk/news/2018/10/09/strangers-like-us-much-more-than-we-realise",
+    "https://bps.org.uk/research-digest/kids-young-five-underestimate-how-much-their-peers-them",
+    "https://sites.duke.edu/tomasellolabduke/files/2022/04/Wolf-Nafe-Tomasello-2021.pdf"
+  ],
+  "status": "pending"
+}
