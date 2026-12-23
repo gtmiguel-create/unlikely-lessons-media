@@ -62,3 +62,4 @@
 - 2026-12-20 | geography | In 2011, a whole country skipped a Friday. On purpose. (Samoa and the International Date Line, 4 July 1892 twice, 30 December 2011 skipped, Tuilaepa, Tokelau; Kiribati 1995)
 - 2026-12-21 | science | Today is the shortest day of the year. The earliest sunset has already passed. (Solstice vs earliest sunset/latest sunrise, equation of time, solar day ~30 s longer, axial tilt, perihelion 3 Jan 2027; USNO)
 - 2026-12-22 | history | In 897, a pope put his predecessor on trial. He had been dead for nine months. (Cadaver Synod, Stephen VI and Formosus, Lateran January 897; Theodore II annulment, John IX ban 898)
+- 2026-12-23 | psychology | After talking to a stranger, you guess how much they liked you. You almost always guess too low. (Liking gap, Boothby, Cooney, Sandstrom & Clark, Psych Science 2018; 102 Yale suitemates Sept-May; Wolf, Nafe & Tomasello 2021, 261 children aged 4-11)
