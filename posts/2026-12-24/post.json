@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "topic": "Tulip mania myth: Charles Mackay, Extraordinary Popular Delusions 1841; Anne Goldgar, Tulipmania 2007 (archives of Haarlem, Amsterdam, Alkmaar, Enkhuizen; ~350 traders; no bankruptcy traced to the crash; Jan van Goyen died bankrupt 1656 after land deals); Haarlem sale 3 Feb 1637; satirical pamphlets; crisis of trust",
+  "slides": [
+    {"type": "cover", "title": "In 1637, the Dutch tulip bubble burst.", "accent": "Almost nobody went broke.", "sub": "So where did the famous story come from?"},
+    {"type": "text", "kicker": "The story you probably know.", "body": "In 1841, the Scottish journalist Charles Mackay put tulips in a famous book about the madness of crowds.\n\nA whole nation went crazy for bulbs, he wrote. When prices crashed, \"substantial merchants were reduced almost to beggary.\""},
+    {"type": "text", "kicker": "The prices really did go wild.", "body": "Over the winter of 1636-37, some bulbs became absurdly expensive. One variety rose about twelvefold in roughly two months.\n\nThen, on 3 February 1637, a tulip sale in Haarlem found no buyers. Within days, the market froze."},
+    {"type": "text", "kicker": "A historian went to the archives.", "body": "Anne Goldgar spent years in the records of Haarlem, Amsterdam, Alkmaar and Enkhuizen.\n\nShe found a few hundred people in the trade. Most were well-off merchants and craftsmen, not the chambermaids and farmers of the legend."},
+    {"type": "text", "kicker": "And no one ruined by tulips.", "body": "Goldgar couldn't find a single bankruptcy she could pin on the crash.\n\nEven the painter Jan van Goyen, often named as a victim, died broke in 1656, nearly 20 years later. He had also lost money on land deals."},
+    {"type": "diagram", "kicker": "So why the legend?", "script": "diagram.py", "body": "In 1637, pamphlets and songs mocked tulip buyers as greedy fools. They were moral tales, not reports. Mackay read them as fact."},
+    {"type": "text", "kicker": "The real damage was trust.", "body": "After the crash, many buyers simply refused to pay for bulbs they had promised to buy.\n\nFor a country that lived on trade and on keeping your word, that was the shock. Goldgar calls it a crisis of trust more than of money."},
+    {"type": "moral", "lead": "The most dramatic version of a story is the one that travels furthest.", "accent": "Before you repeat it, ask who wrote it down, and why."},
+    {"type": "cta", "line": "Save this for the next time someone brings up the tulips."}
+  ],
+  "caption": "In 1637, the Dutch tulip bubble burst, and since Charles Mackay's 1841 book it has been the classic tale of financial madness. But when historian Anne Goldgar went through the Dutch archives, she found a few hundred traders, mostly well-off merchants, and no bankruptcy she could pin on the crash.\n\nMuch of the legend came from satirical pamphlets that were later read as fact.\n\nWhich famous story do you suspect is more myth than history?\n\n#tulipmania #economichistory #dutchgoldenage #financialhistory",
+  "sources": [
+    "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis",
+    "https://www.history.com/articles/tulip-mania-financial-crash-holland",
+    "https://reviews.history.ac.uk/review/666",
+    "https://www.cityam.com/on-this-day-in-1637-the-tulip-bubble-bursts/",
+    "https://www.rijksmuseum.nl/en/collection/publication/Tulip-fever-1637-1637-myth-and-reality--1d2ed286e465eb2580ef807f0c4cbde2"
+  ],
+  "status": "pending"
+}
