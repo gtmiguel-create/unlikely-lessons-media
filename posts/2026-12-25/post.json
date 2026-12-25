@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "topic": "First commercial Christmas card: Henry Cole and John Callcott Horsley, December 1843; 1,000 copies, a shilling each, seen as a commercial flop; temperance complaints; Uniform Penny Post 1840 (Rowland Hill, with Cole's help); Victorian postmen nicknamed robins",
+  "slides": [
+    {"type": "cover", "title": "In 1843, a busy man had too many letters to answer.", "accent": "So he invented the Christmas card.", "sub": "It started as a shortcut. And a flop."},
+    {"type": "text", "kicker": "The Christmas post was piling up.", "body": "Henry Cole was a busy London civil servant. In Victorian England, leaving a letter unanswered was considered rude.\n\nThat December, his friends kept writing. Replying to each one properly would take time he didn't have."},
+    {"type": "text", "kicker": "Partly, it was his own fault.", "body": "In 1840, Britain launched the Penny Post: one penny sent a letter anywhere in the country. Cole had helped Rowland Hill push the reform through.\n\nCheap post meant more post. Including at Christmas."},
+    {"type": "diagram", "kicker": "So he asked an artist friend.", "script": "diagram.py", "body": "John Callcott Horsley drew a three-panel card. A printer made 1,000 copies. Cole only had to add a name."},
+    {"type": "text", "kicker": "Not everyone raised a glass.", "body": "Temperance campaigners complained that the card encouraged drinking. Even the youngest in the picture seemed to have a glass.\n\nAnd at a shilling each, it was too expensive for most families. At the time, it was judged a commercial flop."},
+    {"type": "text", "kicker": "It took decades to catch on.", "body": "Other Victorians soon copied the idea, but it took several decades for Christmas cards to become a real habit in Britain and America.\n\nIn 2013, one of Cole's original cards sold at auction for £22,000."},
+    {"type": "text", "kicker": "And the robins?", "body": "Victorian postmen wore red uniforms, so people nicknamed them \"robins\".\n\nRobins soon turned up on the cards themselves, some with letters in their beaks. A nickname for the postman became a symbol of Christmas."},
+    {"type": "moral", "lead": "A shortcut isn't the opposite of caring.", "accent": "Used well, it lets you care about more people."},
+    {"type": "cta", "line": "Send this to someone who still owes you a reply."}
+  ],
+  "caption": "In 1843, Henry Cole had too many Christmas letters to answer, so he asked the artist John Callcott Horsley to design a printed card. That was the first commercial Christmas card: 1,000 copies, a family toast, and complaints that it encouraged drinking.\n\nThe robins on today's Christmas cards are a nod to Victorian postmen, nicknamed for their red uniforms.\n\nDo you still send Christmas cards, or have you found an even shorter shortcut?\n\n#christmascard #victorianchristmas #henrycole #christmashistory",
+  "sources": [
+    "https://www.vam.ac.uk/articles/the-first-christmas-card",
+    "https://www.smithsonianmag.com/history/history-christmas-card-180957487/",
+    "https://www.whodoyouthinkyouaremagazine.com/feature/history-christmas-cards-victorian-england",
+    "https://www.mentalfloss.com/holidays/christmas/first-christmas-card-was-sent-1843",
+    "https://artsandculture.google.com/story/christmas-through-the-post-british-postal-museum/vwWRgRRsWhIA8A?hl=en",
+    "https://www.londonmuseum.org.uk/collections/london-stories/penny-post-sparked-letter-writing-revolution/",
+    "https://university-collections.wp.st-andrews.ac.uk/?p=14504"
+  ],
+  "status": "pending"
+}
