@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "topic": "Mercury delay line memory: wartime radar clutter cancellation, Eckert & Mauchly patent filed 1947; EDSAC, Cambridge, 6 May 1949, Maurice Wilkes (radar at TRE), 32 mercury tanks ~1.5 m; optimum coding; Turing's gin suggestion (Wilkes, Turing Award lecture 1967, JACM 1968); TNMOC/Peter Linington 2020",
+  "slides": [
+    {"type": "cover", "title": "In 1949, a computer kept its memory as sound.", "accent": "Running through tubes of mercury.", "sub": "It only lasted while it kept moving."},
+    {"type": "text", "kicker": "Early computers needed somewhere to remember.", "body": "To run a program, a machine has to hold its numbers and instructions while it works.\n\nIn the 1940s, there was no cheap, fast way to do that. The answer came from an unlikely place: wartime radar."},
+    {"type": "text", "kicker": "A trick borrowed from radar.", "body": "Radar engineers used tubes of mercury to delay signals, so screens could hide fixed echoes and show only moving targets.\n\nJ. Presper Eckert had worked on them. In 1947, he and John Mauchly filed a patent to use them as computer memory."},
+    {"type": "diagram", "kicker": "Bits became pulses of sound.", "script": "diagram.py", "body": "A crystal turned each bit into a pulse of sound. At the far end, another crystal caught it. The pulse was boosted and sent straight back in."},
+    {"type": "text", "kicker": "Cambridge, May 1949.", "body": "Maurice Wilkes, who had worked on radar during the war, built EDSAC, one of the first stored-program computers.\n\nIts memory was 32 mercury tanks, each about 1.5 metres long, kept at a steady temperature. Cut the power, and everything was gone."},
+    {"type": "text", "kicker": "You had to wait for your number.", "body": "Each tank was a loop. To read a number, the machine waited until it came round past the reader.\n\nSo programmers learned to place instructions where they would arrive just in time. It was called \"optimum coding\"."},
+    {"type": "text", "kicker": "Turing had a cheaper idea.", "body": "Mercury was heavy and expensive. Alan Turing suggested gin, which he said had alcohol and water in just the right proportions. Wilkes told the story in his 1967 Turing Award lecture.\n\nIn 2020, an engineer rebuilding EDSAC checked. Gin wouldn't have worked."},
+    {"type": "moral", "lead": "Some things are only kept by passing through your hands, again and again.", "accent": "Stop the loop, and they quietly disappear."},
+    {"type": "cta", "line": "Share this with someone who would have tried the gin."}
+  ],
+  "caption": "In 1949, the EDSAC computer in Cambridge kept its memory as pulses of sound travelling through tubes of mercury. Mercury delay line memory was borrowed from wartime radar, and the data only survived while it kept circulating.\n\nAlan Turing even suggested using gin instead.\n\nWhat's something in your life that only lasts if you keep it moving?\n\n#computerhistory #EDSAC #alanturing #retrocomputing",
+  "sources": [
+    "https://www.computerhistory.org/storageengine/edsac-computer-employs-delay-line-storage/",
+    "https://www.computerhistory.org/revolution/memory-storage/8/309",
+    "https://www.cl.cam.ac.uk/events/EDSAC99/statistics.html",
+    "https://en.wikipedia.org/wiki/EDSAC",
+    "https://en.wikipedia.org/wiki/Delay-line_memory",
+    "https://www.tnmoc.org/notes-from-the-museum/2020/3/31/delay-line-storage-in-edsac-pick-your-poison",
+    "https://www.arabou.edu.kw/faculties/computer/Documents/ReadingList/ITC/a1967-wilkes.pdf",
+    "https://en.wikipedia.org/wiki/Maurice_Wilkes"
+  ],
+  "status": "pending"
+}
