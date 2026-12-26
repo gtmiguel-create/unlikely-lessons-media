@@ -64,3 +64,4 @@
 - 2026-12-22 | history | In 897, a pope put his predecessor on trial. He had been dead for nine months. (Cadaver Synod, Stephen VI and Formosus, Lateran January 897; Theodore II annulment, John IX ban 898)
 - 2026-12-23 | psychology | After talking to a stranger, you guess how much they liked you. You almost always guess too low. (Liking gap, Boothby, Cooney, Sandstrom & Clark, Psych Science 2018; 102 Yale suitemates Sept-May; Wolf, Nafe & Tomasello 2021, 261 children aged 4-11)
 - 2026-12-24 | economics | In 1637, the Dutch tulip bubble burst. Almost nobody went broke. (Tulip mania myth, Charles Mackay 1841; Anne Goldgar, Tulipmania 2007; Haarlem 3 Feb 1637; Jan van Goyen 1656; satirical pamphlets)
+- 2026-12-26 | technology | In 1949, a computer kept its memory as sound. Running through tubes of mercury. (Mercury delay line memory, EDSAC, Maurice Wilkes, Eckert radar patent 1947, optimum coding, Turing's gin, TNMOC/Linington 2020)
