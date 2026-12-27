@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-27",
+  "topic": "Hume's missing shade of blue: copy principle, Treatise 1739 (T 1.1.1.10), Philosophical Essays 1748 / Enquiry Section II para 16, 'scarcely worth our observing'",
+  "slides": [
+    {"type": "cover", "title": "In 1739, a philosopher made a rule about the mind.", "accent": "Then he broke it with one shade of blue.", "sub": "And decided it didn't matter."},
+    {"type": "text", "kicker": "The rule: no experience, no idea.", "body": "David Hume, a young Scottish philosopher, argued that everything in your head starts as something you once saw, heard or felt.\n\nIdeas are just faint copies. In his words: \"The most lively thought is still inferior to the dullest sensation.\""},
+    {"type": "text", "kicker": "His examples were hard to argue with.", "body": "A person born blind has no idea of colour.\n\nAnd you can't truly picture the taste of a pineapple until you've tasted one.\n\nNo impression first, no idea after. Simple."},
+    {"type": "diagram", "kicker": "Then he set himself a test.", "script": "diagram.py", "body": "Picture a man who has seen for 30 years and met every colour except one shade of blue. Lay out all the others, darkest to lightest. He'll notice a blank."},
+    {"type": "text", "kicker": "Could he imagine the missing blue?", "body": "Hume's own answer: yes, almost everyone would agree he could.\n\nBut that means an idea with no experience behind it. His rule, broken by his own example."},
+    {"type": "text", "kicker": "His verdict: not worth worrying about.", "body": "Hume called the case \"so singular, that it is scarcely worth our observing\" and kept his rule.\n\nBut he didn't hide it. He put it in his first book in 1739 and again in 1748. Philosophers are still arguing about it."},
+    {"type": "moral", "lead": "When something doesn't fit your rule, write it down anyway.", "accent": "Someone else may see what it means."},
+    {"type": "cta", "line": "Share this with someone who loves a good exception."}
+  ],
+  "caption": "David Hume's missing shade of blue is one of philosophy's most famous loose ends. In 1739 he argued that every idea is a copy of an experience, then described a man who could imagine a shade of blue he had never seen.\n\nHume called it too rare to matter. Philosophers have been arguing about it ever since.\n\nCan you imagine a colour you've never seen?\n\n#davidhume #philosophy #empiricism #missingshadeofblue",
+  "sources": [
+    "https://davidhume.org/texts/t/1/1/1",
+    "https://gutenberg.org/files/9662/9662-h/9662-h.htm",
+    "https://plato.stanford.edu/entries/hume/",
+    "https://en.wikipedia.org/wiki/The_Missing_Shade_of_Blue",
+    "https://philosophyalevel.com/posts/hume-missing-shade-of-blue/"
+  ],
+  "status": "pending"
+}
