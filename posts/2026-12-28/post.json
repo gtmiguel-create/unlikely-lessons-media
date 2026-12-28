@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-28",
+  "topic": "Lake Nyos limnic eruption, Cameroon, 21 August 1986; CO2 cloud; Lake Monoun 1984 (37 deaths); degassing pipes 2001 and 2011, self-sustaining flow",
+  "slides": [
+    {"type": "cover", "title": "In 1986, a quiet lake in Cameroon", "accent": "breathed out.", "sub": "Over 1,700 people died that night."},
+    {"type": "text", "kicker": "A calm crater lake. An ordinary evening.", "body": "Lake Nyos fills an old volcanic crater in north-west Cameroon, more than 200 metres deep.\n\nOn 21 August 1986, at around 9:30 p.m., people in the villages below heard a rumble that lasted a few seconds.\n\nThen they began to collapse."},
+    {"type": "text", "kicker": "The killer was carbon dioxide.", "body": "The lake had released a huge cloud of it. Heavier than air, the gas didn't drift up. It flowed down the valleys, low to the ground, like an invisible flood.\n\nIt killed people, thousands of cattle, even insects. Houses and plants were left untouched."},
+    {"type": "diagram", "kicker": "The lake was a sealed soda bottle.", "script": "diagram.py", "body": "Volcanic gas seeped into the cold deep water. The weight of the water above kept it dissolved. When the layers were disturbed, the lake fizzed all at once."},
+    {"type": "text", "kicker": "Nobody knows exactly what set it off.", "body": "A landslide, a small eruption on the lakebed, cold rain on one side. Some scientists think no trigger was needed at all: the deep water was simply full.\n\nAnd it had happened before. In 1984, a smaller release at Lake Monoun, also in Cameroon, killed 37 people."},
+    {"type": "text", "kicker": "The fix: let it fizz slowly.", "body": "In 2001, engineers lowered a pipe to the bottom of Nyos. A pump got the deep water moving. Then the rising bubbles kept the flow going by themselves, with no power at all.\n\nTwo more pipes followed in 2011."},
+    {"type": "moral", "lead": "The most dangerous pressure is the kind that builds quietly.", "accent": "Let it out a little at a time, before it lets itself out."},
+    {"type": "cta", "line": "Save this for the next time things feel a bit too calm."}
+  ],
+  "caption": "On 21 August 1986, Lake Nyos in Cameroon released a huge cloud of carbon dioxide in a single night. This rare limnic eruption killed more than 1,700 people in the villages below.\n\nThe gas had been building up in the deep water like a sealed soda bottle. Today, pipes let the lake fizz it out slowly.\n\nHad you ever heard of a lake that could do this?\n\n#lakenyos #limniceruption #cameroon #geology #volcanoes",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+    "https://en.wikipedia.org/wiki/Lake_Nyos",
+    "https://www.scientificamerican.com/blog/history-of-geology/august-21-1986-the-lake-nyos-catastrophe/",
+    "https://www.history.com/this-day-in-history/August-21/gas-cloud-kills-cameroon-villagers",
+    "https://www.usgs.gov/publications/degassing-lakes-nyos-and-monoun-defusing-certain-disaster",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242283"
+  ],
+  "status": "pending"
+}
