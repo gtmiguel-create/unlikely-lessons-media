@@ -66,3 +66,4 @@
 - 2026-12-24 | economics | In 1637, the Dutch tulip bubble burst. Almost nobody went broke. (Tulip mania myth, Charles Mackay 1841; Anne Goldgar, Tulipmania 2007; Haarlem 3 Feb 1637; Jan van Goyen 1656; satirical pamphlets)
 - 2026-12-26 | technology | In 1949, a computer kept its memory as sound. Running through tubes of mercury. (Mercury delay line memory, EDSAC, Maurice Wilkes, Eckert radar patent 1947, optimum coding, Turing's gin, TNMOC/Linington 2020)
 - 2026-12-27 | philosophy | In 1739, a philosopher made a rule about the mind. Then he broke it with one shade of blue. (Hume's missing shade of blue, Treatise 1.1.1.10 1739, Enquiry/Philosophical Essays 1748 Section II, copy principle, pineapple, 'scarcely worth our observing')
+- 2026-12-28 | science | In 1986, a quiet lake in Cameroon breathed out. (Lake Nyos limnic eruption, 21 August 1986, CO2 cloud; Lake Monoun 1984; degassing pipes 2001 and 2011)
