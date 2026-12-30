@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "topic": "End of history illusion, Quoidbach, Gilbert & Wilson, Science 2013 (19,000+ participants aged 18-68; band study $129 vs $80); critique by Christian Jarrett, BPS 2013; Gilbert TED 2014",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "You've changed a lot in the last ten years.",
+      "accent": "You think that's over.",
+      "sub": "Almost everyone does."
+    },
+    {
+      "type": "text",
+      "kicker": "Over 19,000 people. Two simple questions.",
+      "body": "In studies published in 2013, psychologists Jordi Quoidbach, Daniel Gilbert and Timothy Wilson surveyed adults aged 18 to 68 about their personality, values and tastes.\n\nSome described how much they had changed in the last ten years. Others predicted how much they would change in the next ten."
+    },
+    {
+      "type": "diagram",
+      "kicker": "Then they lined the answers up.",
+      "script": "diagram.py",
+      "body": "An 18-year-old's forecast was compared with a 28-year-old's memory of the same stretch of life. Then 19 with 29, and so on."
+    },
+    {
+      "type": "text",
+      "kicker": "Every age got it wrong.",
+      "body": "Older people expected less change, and remembered less too. But at every age, people predicted less change than people ten years older said they had lived through.\n\nThe researchers called it the end of history illusion."
+    },
+    {
+      "type": "text",
+      "kicker": "Then came the band test.",
+      "body": "People were asked what they'd pay to see their favourite band play in ten years. On average: $129.\n\nOthers were asked what they'd pay to see their favourite band from ten years ago, playing next week. On average: $80."
+    },
+    {
+      "type": "text",
+      "kicker": "Not everyone is convinced.",
+      "body": "Critics note that the study compared different people, and that remembered change isn't measured change. If you can't tell which way you'll change, guessing “no change” can look sensible.\n\nStill, the gap showed up in personality, values and tastes alike."
+    },
+    {
+      "type": "text",
+      "kicker": "Gilbert put it in one line.",
+      "body": "“Human beings are works in progress that mistakenly think they're finished.”\n\nDaniel Gilbert, TED talk, 2014."
+    },
+    {
+      "type": "moral",
+      "lead": "Who you are today feels like the final version.",
+      "accent": "It's only the latest draft."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time you say “I’ll never change.”"
+    }
+  ],
+  "caption": "The end of history illusion: in a 2013 Science study of over 19,000 people, adults of every age expected to change less in the next ten years than they had changed in the last ten. Personality, values, even favourite bands.\n\nWhat's something about you now that your younger self would never have believed?\n\n#endofhistoryillusion #psychology #danielgilbert #personalitychange #futureself",
+  "sources": [
+    "https://midus.wisc.edu/wp-content/uploads/2024/04/1256.pdf",
+    "https://en.wikipedia.org/wiki/End-of-history_illusion",
+    "https://www.nbcnews.com/id/wbna50355935",
+    "https://www.bps.org.uk/research-digest/end-history-illusion-illusion",
+    "https://www.ted.com/talks/dan_gilbert_the_psychology_of_your_future_self"
+  ],
+  "status": "pending"
+}
