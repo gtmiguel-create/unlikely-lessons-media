@@ -68,3 +68,4 @@
 - 2026-12-27 | philosophy | In 1739, a philosopher made a rule about the mind. Then he broke it with one shade of blue. (Hume's missing shade of blue, Treatise 1.1.1.10 1739, Enquiry/Philosophical Essays 1748 Section II, copy principle, pineapple, 'scarcely worth our observing')
 - 2026-12-28 | science | In 1986, a quiet lake in Cameroon breathed out. (Lake Nyos limnic eruption, 21 August 1986, CO2 cloud; Lake Monoun 1984; degassing pipes 2001 and 2011)
 - 2026-12-29 | history | On Christmas morning 1950, four students stole a king's stone. Then they dropped it. (Stone of Destiny/Scone, Westminster Abbey 25 Dec 1950; Hamilton, Vernon, Matheson, Stuart; Arbroath Abbey 11 April 1951; returned to Scotland 1996)
+- 2026-12-30 | psychology | You've changed a lot in the last ten years. You think that's over. (End of history illusion, Quoidbach, Gilbert & Wilson, Science 2013; 19,000+ aged 18-68; band study $129 vs $80; Jarrett/BPS critique; Gilbert TED 2014)
