@@ -1,10 +1,30 @@
 {
   "_about": "TikTok comment counts per video (Metricool TKPO09), as of last check. Compare each run; report only videos whose count went up, with the link. Includes our own replies, so after the account replies the count rises too: update the number after reporting.",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": {
     "7709150557448998176": "Pastry War: 1 comment (Arturj_12) + 1 reply from the account, already answered"
   },
   "videos": {
+    "7724687855468956961": {
+      "published": "2026-12-29",
+      "url": "https://www.tiktok.com/@unlikely.lessons/video/7724687855468956961",
+      "comments": 0
+    },
+    "7724286390921432359": {
+      "published": "2026-12-28",
+      "url": "https://www.tiktok.com/@unlikely.lessons/video/7724286390921432359",
+      "comments": 1
+    },
+    "7723911981224299815": {
+      "published": "2026-12-27",
+      "url": "https://www.tiktok.com/@unlikely.lessons/video/7723911981224299815",
+      "comments": 0
+    },
+    "7723605437244886305": {
+      "published": "2026-12-26",
+      "url": "https://www.tiktok.com/@unlikely.lessons/video/7723605437244886305",
+      "comments": 0
+    },
     "7722805308178844967": {
       "published": "2026-12-24",
       "url": "https://www.tiktok.com/@unlikely.lessons/video/7722805308178844967",
