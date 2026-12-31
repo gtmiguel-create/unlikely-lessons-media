@@ -69,3 +69,4 @@
 - 2026-12-28 | science | In 1986, a quiet lake in Cameroon breathed out. (Lake Nyos limnic eruption, 21 August 1986, CO2 cloud; Lake Monoun 1984; degassing pipes 2001 and 2011)
 - 2026-12-29 | history | On Christmas morning 1950, four students stole a king's stone. Then they dropped it. (Stone of Destiny/Scone, Westminster Abbey 25 Dec 1950; Hamilton, Vernon, Matheson, Stuart; Arbroath Abbey 11 April 1951; returned to Scotland 1996)
 - 2026-12-30 | psychology | You've changed a lot in the last ten years. You think that's over. (End of history illusion, Quoidbach, Gilbert & Wilson, Science 2013; 19,000+ aged 18-68; band study $129 vs $80; Jarrett/BPS critique; Gilbert TED 2014)
+- 2026-12-31 | economics | In 1902, Hanoi paid people to kill rats. So people started farming them. (Great Hanoi Rat Hunt, one cent per tail, tailless rats, rat farms; Michael G. Vann 2003/OUP; cobra effect, Siebert 2001, weak evidence)
