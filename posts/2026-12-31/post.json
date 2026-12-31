@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "topic": "Great Hanoi Rat Hunt 1902, one-cent bounty per tail, tailless rats and rat farms; Michael G. Vann (French Colonial History 2003; OUP book); cobra effect, Horst Siebert 2001, weak evidence",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In 1902, Hanoi paid people to kill rats.",
+      "accent": "So people started farming them.",
+      "sub": "A true story about incentives."
+    },
+    {
+      "type": "text",
+      "kicker": "A modern city, with a modern problem.",
+      "body": "Under French rule, Hanoi got new sewers, laid mostly under the French quarter. Rats loved them: dark, safe, and no predators.\n\nWith bubonic plague spreading in the region, those rats were a real threat."
+    },
+    {
+      "type": "text",
+      "kicker": "First, the city hired rat catchers.",
+      "body": "Vietnamese workers went down into the sewers, paid by the rat. The counts climbed fast.\n\nBy June 1902, they were killing more than 10,000 rats on some days. One day, over 20,000."
+    },
+    {
+      "type": "text",
+      "kicker": "Then anyone could join in.",
+      "body": "The city opened a bounty to the public: one cent per rat.\n\nOfficials didn't want piles of dead rats at their offices. So you only had to hand in the tail."
+    },
+    {
+      "type": "diagram",
+      "kicker": "People did the maths.",
+      "script": "diagram.py",
+      "body": "A rat with no tail can still make more rats. And more rats meant more cents."
+    },
+    {
+      "type": "text",
+      "kicker": "Soon, rats without tails appeared.",
+      "body": "Inspectors found farms outside Hanoi breeding rats for their tails, and rats being smuggled in from elsewhere.\n\nThe bounty was scrapped. The rats stayed, and plague still reached the city."
+    },
+    {
+      "type": "text",
+      "kicker": "We know because the files survived.",
+      "body": "In the 1990s, historian Michael Vann found the daily rat counts in a French colonial archive.\n\nThe more famous version, about cobras in British India, gave this trap its name: the cobra effect. Its evidence is much thinner."
+    },
+    {
+      "type": "moral",
+      "lead": "Pay for the proof of a result, and you'll get the proof.",
+      "accent": "Not always the result."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time you set a target."
+    }
+  ],
+  "caption": "In 1902, French colonial Hanoi offered a one-cent bounty for every rat tail, to fight the rats in its new sewers and the threat of plague. People cut off the tails, let the rats go, and even bred them on farms outside the city. A textbook perverse incentive, long before anyone called it the cobra effect.\n\nWhat's a rule or target you've seen backfire?\n\n#GreatHanoiRatHunt #PerverseIncentives #CobraEffect #ColonialHistory #Hanoi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre",
+    "https://www.atlasobscura.com/articles/hanoi-rat-massacre-1902",
+    "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html",
+    "https://saigoneer.com/hanoi-heritage/23265-author-michael-vann-on-hanoi-s-infamous-colonial-rat-hunt",
+    "https://en.wikipedia.org/wiki/Perverse_incentive"
+  ],
+  "status": "pending"
+}
