@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "topic": "Public Domain Day 2027: Dalí's The Persistence of Memory (1931) enters the US public domain (95 years); in Spain/EU life+70, Dalí died 23 Jan 1989, so protected until 2060; MoMA 162.1934, camembert",
+  "slides": [
+    {"type": "cover", "title": "Since this morning, Dalí's melting clocks are free.", "accent": "But only in America.", "sub": "A story about where rules stop."},
+    {"type": "text", "kicker": "A small painting from 1931.", "body": "Salvador Dalí's The Persistence of Memory is only 24 by 33 centimetres.\n\nHe said the soft watches came from a Camembert melting in the sun. Since 1934, the painting has hung at MoMA in New York."},
+    {"type": "text", "kicker": "In the US, copyright has a clock.", "body": "Works published in 1931 were protected for 95 years. That time ran out today, 1 January 2027.\n\nDalí's clocks join Chaplin's City Lights and the 1931 films of Dracula and Frankenstein. Anyone there can now copy, print or remix them."},
+    {"type": "text", "kicker": "In Europe, the clock starts later.", "body": "In Spain and the rest of the EU, the count doesn't begin with the work. It begins with the artist's death: life plus 70 years.\n\nDalí died in Figueres on 23 January 1989."},
+    {"type": "diagram", "kicker": "One painting. Two clocks.", "script": "diagram.py", "body": "Same canvas, same brushstrokes. 33 years apart."},
+    {"type": "text", "kicker": "So, is it free or not?", "body": "It depends on where you ask. A print shop in New York can sell Dalí T-shirts from today. One in Barcelona still needs permission.\n\nLawyers put it simply: public domain is a national status, not a global one."},
+    {"type": "moral", "lead": "Most rules feel universal until you cross a border.", "accent": "Before you say \"that's allowed\", ask: where?"},
+    {"type": "cta", "line": "Save this for the next time someone says \"it's free to use\"."}
+  ],
+  "caption": "The Persistence of Memory, Salvador Dalí's painting of melting clocks, entered the US public domain today, along with other works from 1931 like City Lights and Frankenstein. In Europe, where copyright lasts for the artist's life plus 70 years, it stays protected until 2060. Same painting, two very different clocks.\n\nWhich 1931 work would you remix first?\n\n#PublicDomainDay #SalvadorDali #PersistenceOfMemory #Copyright #Surrealism",
+  "sources": [
+    "https://cspd.law.duke.edu/",
+    "https://www.ksl.com/article/51655253/these-notable-works-are-entering-the-public-domain-in-2027",
+    "https://www.sebsauerborn.com/the-brief/public-domain-day-2027-dracula-frankenstein-city-lights",
+    "https://abc7.com/story/dracula-frankenstein-movies-will-enter-public-domain-2027/20157986/",
+    "https://www.moma.org/collection/works/79018",
+    "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+    "https://en.wikipedia.org/wiki/Copyright_law_of_Spain",
+    "https://en.sigmalive.com/on-this-day-salvador-dali-dies-at-84-1989/"
+  ],
+  "status": "pending"
+}
