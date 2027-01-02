@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: "DM Serif Display"; src: url("assets/fonts/DMSerif.ttf"); }
+@font-face { font-family: "InterUL"; src: url("assets/fonts/Inter.ttf"); font-weight: 100 900; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#1B2430; }
+#root { width:100%; height:100%; position:relative; color:#F3EEE3; }
+#bg { position:absolute; inset:0; background: radial-gradient(1200px 900px at 50% 40%, #223047 0%, #1B2430 60%, #141B25 100%); }
+#stage { position:absolute; left:90px; top:330px; width:900px; height:900px; }
+#stage .lay { position:absolute; inset:0; background:url("assets/raven/raven3d.png") center/100% 100% no-repeat;  }
+#halo { position:absolute; inset:-80px; background: radial-gradient(closest-side at 50% 48%, rgba(70,100,160,.22), rgba(70,100,160,0)); }
+#books { clip-path: inset(66% 0 0 0); }
+#body  { clip-path: inset(0 0 34% 0); transform-origin: 48% 66%; }
+#light { position:absolute; inset:0; pointer-events:none;
+  background: radial-gradient(360px 300px at 42% 30%, rgba(255,214,150,.16), rgba(255,214,150,0)); mix-blend-mode:screen; }
+#mark { position:absolute; top:1330px; width:100%; text-align:center; font:700 54px "InterUL"; letter-spacing:.26em; color:#C8862A; }
+#line { position:absolute; top:1430px; left:50%; width:120px; height:6px; margin-left:-60px; background:#C8862A; }
+#tag { position:absolute; top:1480px; width:100%; text-align:center; font:italic 48px "DM Serif Display"; color:#F3EEE3; }
+#veil { position:absolute; inset:0; background:#1B2430; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3.2" data-width="1080" data-height="1920">
+  <div id="bg"></div>
+  <div id="stage" class="clip" data-start="0" data-duration="3.2" data-track-index="1">
+    <div id="halo"></div><div class="lay" id="books"></div>
+    <div class="lay" id="body"></div>
+    <div id="light"></div>
+  </div>
+  <div id="mark" class="clip" data-start="0" data-duration="3.2" data-track-index="2">UNLIKELY LESSONS</div>
+  <div id="line" class="clip" data-start="0" data-duration="3.2" data-track-index="3"></div>
+  <div id="tag" class="clip" data-start="0" data-duration="3.2" data-track-index="4">one story, one lesson</div>
+  <div id="veil" class="clip" data-start="0" data-duration="3.2" data-track-index="5"></div>
+  <audio id="wh" class="clip" src="assets/sfx/whoosh.wav" data-start="0.05" data-volume="0.35" data-track-index="6"></audio>
+  <audio id="ch" class="clip" src="assets/sfx/chime.wav" data-start="1.0" data-volume="0.45" data-track-index="7"></audio>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#veil", {opacity:1}, {opacity:0, duration:.6, ease:"power2.out"}, 0);
+  tl.fromTo("#stage", {scale:1.0, y:20}, {scale:1.05, y:0, duration:3.2, ease:"sine.out"}, 0);
+  // respirar: peito sobe e desce, cabeça acompanha com um atraso mínimo
+  tl.to("#body", {scaleY:1.022, scaleX:1.008, duration:.8, yoyo:true, repeat:3, ease:"sine.inOut"}, 0);
+  tl.to("#body", {rotation:-1.2, duration:1.6, yoyo:true, repeat:1, ease:"sine.inOut"}, 0);
+  tl.fromTo("#light", {opacity:.4}, {opacity:1, duration:1.6, yoyo:true, repeat:1, ease:"sine.inOut"}, 0);
+  tl.fromTo("#mark", {opacity:0, scale:1.15}, {opacity:1, scale:1, duration:.8, ease:"power3.out"}, .7);
+  tl.fromTo("#line", {scaleX:0}, {scaleX:1, duration:.5, ease:"power3.out"}, 1.0);
+  tl.fromTo("#tag", {opacity:0, y:16}, {opacity:1, y:0, duration:.5, ease:"power2.out"}, 1.2);
+  tl.to("#veil", {opacity:1, duration:.35, ease:"power2.in"}, 2.85);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

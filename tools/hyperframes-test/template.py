@@ -189,7 +189,10 @@ def render(d):
     scene("lesson", """
       <div class="glow"></div>
       <div class="moral" id="mor-a">Pay for proof of a result, and you'll get the proof.</div>
-      <div class="moral accent it" id="mor-b">Not always the result.</div>""", lambda st: f"""
+      <div class="moral accent it" id="mor-b">Not always the result.</div>
+      <div id="lr"><div class="lay" id="lr-books"></div><div class="lay" id="lr-body"></div></div>""", lambda st: f"""
+  tl.fromTo("#lr", {{opacity:0, y:40}}, {{opacity:1, y:0, duration:.7, ease:"power2.out"}}, {st + .2});
+  tl.to("#lr-body", {{scaleY:1.022, scaleX:1.008, duration:.8, yoyo:true, repeat:{int(sc['lesson'][1] / .8) + 1}, ease:"sine.inOut"}}, {st});
   tl.fromTo("#mor-a", {{opacity:0, y:30, filter:"blur(8px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:.6}}, {round(d['sent']['lesson'][1][0] + st - .1, 3)});
   tl.fromTo("#mor-b", {{opacity:0, y:30, filter:"blur(8px)"}}, {{opacity:1, y:0, filter:"blur(0px)", duration:.6}}, {round(cues['not_always'] - .1, 3)});
 """)
@@ -302,29 +305,27 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:var(--gro
 #hook-a {{ top:440px; font-size:80px; }} #hook-b {{ top:690px; }}
 .accent {{ color:var(--ochre); }}
 .it, #hook-b {{ font-style:italic; }}
-.rats {{ position:absolute; left:90px; top:900px; }}
-.grid {{ top:850px; }}
-.ill {{ position:absolute; left:90px; top:430px; overflow:visible; }}
+.rats {{ position:absolute; left:90px; top:1020px; transform:scale(1.1); transform-origin:50% 0; }}
+.grid {{ top:1000px; }}
+.ill {{ position:absolute; left:90px; top:520px; overflow:visible; transform:scale(1.12); transform-origin:50% 0; }}
 .stamp {{ position:absolute; left:0; right:0; margin:auto; width:max-content; padding:10px 30px; border:12px solid currentColor; border-radius:18px; font:800 76px "InterUL"; letter-spacing:.02em; }}
 .red {{ color:#B8382F; }}
-#plague {{ top:950px; font-size:60px; border-width:9px; }}
-.big2 {{ top:650px; font-size:70px; }}
-.num {{ position:absolute; top:520px; width:100%; text-align:center; font:200px "DM Serif Display"; }}
-.sub {{ position:absolute; top:780px; width:100%; text-align:center; font:500 46px "InterUL"; color:var(--ochre); }}
-.cobra {{ top:1000px; font:italic 64px "DM Serif Display"; }}
+#plague {{ top:1120px; font-size:60px; border-width:9px; }}
+.big2 {{ top:760px; font-size:70px; }}
+.num {{ position:absolute; top:560px; width:100%; text-align:center; font:200px "DM Serif Display"; }}
+.sub {{ position:absolute; top:830px; width:100%; text-align:center; font:500 46px "InterUL"; color:var(--ochre); }}
+.cobra {{ top:1250px; font:italic 64px "DM Serif Display"; }}
 .glow {{ position:absolute; inset:0; background: radial-gradient(520px 520px at 50% 45%, rgba(255,215,140,.14), rgba(255,215,140,0)); }}
 .moral {{ position:absolute; left:108px; right:108px; text-align:center; font:80px/1.16 "DM Serif Display"; }}
-#mor-a {{ top:430px; }} #mor-b {{ top:820px; }}
+#mor-a {{ top:400px; font-size:74px; }} #mor-b {{ top:720px; font-size:74px; }}
+#lr {{ position:absolute; left:260px; top:960px; width:560px; height:560px; }}
+#lr .lay {{ position:absolute; inset:0; background:url("assets/raven/raven3d.png") center/100% 100% no-repeat;  }}
+#lr-books {{ clip-path: inset(66% 0 0 0); }} #lr-body {{ clip-path: inset(0 0 34% 0); transform-origin:48% 66%; }}
 .cta {{ top:480px; font-size:96px; }}
 .follow {{ position:absolute; top:900px; width:100%; text-align:center; font:700 50px "InterUL"; color:var(--ochre); }}
 #captions {{ z-index:7; }}
-.cap {{ position:absolute; left:0; right:0; top:1100px; text-align:center; opacity:0; visibility:hidden; }}
+.cap {{ position:absolute; left:0; right:0; top:1420px; text-align:center; opacity:0; visibility:hidden; }}
 .cap b {{ display:inline-block; max-width:900px; padding:14px 30px; border-radius:22px; background:rgba(10,14,20,.72); font:800 60px/1.15 "InterUL"; }}
-#raven {{ position:absolute; left:70px; top:1255px; width:420px; height:560px; z-index:5; }}
-#raven-body {{ position:absolute; left:0; top:0; width:420px; height:420px; }}
-#raven-body img {{ position:absolute; left:0; top:0; width:420px; height:420px; opacity:0; }}
-#raven-body img#m0 {{ opacity:1; }}
-#books {{ position:absolute; left:0; top:368px; width:420px; height:180px; }}
 </style>
 </head>
 <body>
@@ -334,26 +335,14 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:var(--gro
   <div class="brand">UNLIKELY LESSONS</div>
   {''.join(html_scenes)}
   <div id="captions" class="clip" data-start="0" data-duration="{total}" data-track-index="2" data-track-kind="captions">{''.join(caps_html)}</div>
-  <div id="raven">
-    <img id="books" src="assets/raven/books.png" alt="">
-    <div id="raven-body">
-      <img id="m0" src="assets/raven/m0.png" alt=""><img id="m1" src="assets/raven/m1.png" alt="">
-      <img id="m2" src="assets/raven/m2.png" alt=""><img id="m3" src="assets/raven/m3.png" alt="">
-      <img id="blink" src="assets/raven/blink.png" alt="">
-    </div>
-  </div>
   {voice}
   {''.join(sounds)}
 </div>
 <script>
   window.__timelines = window.__timelines || {{}};
   const tl = gsap.timeline({{ paused: true }});
-  tl.to("#raven-body", {{ y:-6, duration:1.05, yoyo:true, repeat:{int(total / 1.05)}, ease:"sine.inOut" }}, 0);
-  tl.to("#raven-body", {{ rotation:-3, transformOrigin:"55% 75%", duration:2.3, yoyo:true, repeat:{int(total / 2.3)}, ease:"sine.inOut" }}, 0);
   {''.join(js)}
   {chr(10).join(caps_js)}
-  {chr(10).join(mouth_js)}
-  {chr(10).join(blink_js)}
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>
