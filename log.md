@@ -71,3 +71,4 @@
 - 2026-12-30 | psychology | You've changed a lot in the last ten years. You think that's over. (End of history illusion, Quoidbach, Gilbert & Wilson, Science 2013; 19,000+ aged 18-68; band study $129 vs $80; Jarrett/BPS critique; Gilbert TED 2014)
 - 2026-12-31 | economics | In 1902, Hanoi paid people to kill rats. So people started farming them. (Great Hanoi Rat Hunt, one cent per tail, tailless rats, rat farms; Michael G. Vann 2003/OUP; cobra effect, Siebert 2001, weak evidence)
 - 2027-01-01 | art | Since this morning, Dalí's melting clocks are free. But only in America. (Public Domain Day 2027, The Persistence of Memory 1931, US 95-year term vs EU/Spain life+70, Dalí d. 23 Jan 1989 → 2060; MoMA 162.1934, camembert)
+- 2027-01-02 | technology | Each pixel in your camera sees just one colour. It guesses the other two. (Bayer filter, Bryce Bayer, Kodak, US Patent 3,971,065 filed 1975 / granted 1976, 50% green, demosaicing)
