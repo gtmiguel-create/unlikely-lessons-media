@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "topic": "Bayer filter, Bryce Bayer, Kodak, US Patent 3,971,065 (filed March 1975, granted July 1976), 50% green, demosaicing",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Each pixel in your camera sees just one colour.",
+      "accent": "It guesses the other two.",
+      "sub": "The Kodak idea inside almost every photo."
+    },
+    {
+      "type": "text",
+      "kicker": "A camera sensor is colour-blind.",
+      "body": "Each pixel on a sensor counts how much light hits it. Light, not colour.\n\nThe obvious way to get colour was to split the light into three beams and use three sensors. It worked, but it was big and expensive."
+    },
+    {
+      "type": "text",
+      "kicker": "A Kodak scientist found a shortcut.",
+      "body": "Bryce Bayer, a researcher at Kodak in Rochester, New York, proposed a single sensor with a tiny colour filter over every pixel: red, green or blue.\n\nKodak filed the patent in 1975. It was granted in July 1976."
+    },
+    {
+      "type": "diagram",
+      "kicker": "Half of the pixels are green.",
+      "script": "diagram.py",
+      "body": "Every 2×2 square: two green, one red, one blue."
+    },
+    {
+      "type": "text",
+      "kicker": "Why so much green?",
+      "body": "Our eyes judge brightness and detail mostly through green light. Bayer's patent even called the green pixels \"luminance\" elements, and the red and blue ones \"chrominance\".\n\nHe put the most pixels where our eyes would notice."
+    },
+    {
+      "type": "text",
+      "kicker": "Then the camera fills in the gaps.",
+      "body": "Each pixel measured one colour out of three. The other two are worked out from its neighbours. It's called demosaicing.\n\nSo two thirds of the colour values in your photo were never measured. They're educated guesses."
+    },
+    {
+      "type": "text",
+      "kicker": "It's still in your pocket.",
+      "body": "Half a century later, Bayer's pattern is in nearly every digital camera and phone. On most cameras, a RAW file still holds the mosaic, and your editing app does the guessing.\n\nBryce Bayer died in 2012, aged 83."
+    },
+    {
+      "type": "moral",
+      "lead": "You don't have to measure everything.",
+      "accent": "Measure what matters most, and make good guesses about the rest."
+    },
+    {
+      "type": "cta",
+      "line": "Save this for the next time you zoom in on a photo."
+    }
+  ],
+  "caption": "The Bayer filter is why your camera sees colour. Kodak scientist Bryce Bayer patented it in 1976: each pixel on the image sensor records only red, green or blue, and half of them are green, because that's where our eyes see the most detail. The missing colours are filled in by demosaicing.\n\nDid you know your photos were partly guessed?\n\n#BayerFilter #BryceBayer #ImageSensor #Demosaicing #DigitalPhotography",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bryce_Bayer",
+    "https://en.wikipedia.org/wiki/Bayer_filter",
+    "https://www.docketalarm.com/cases/PTAB/IPR2019-01065/Apple_Inc._v._Red.com_LLC/05-06-2019-Petitioner/Exhibit-1016-Ex1016___US3971065_Bayer",
+    "https://www.imaging-resource.com/news/2012/11/20/bryce-bayer-who-created-bayer-filter-for-digital-cameras-has-died",
+    "https://www.dpreview.com/articles/5351701364/brycebayerhonor",
+    "https://www.tvtechnology.com/news/bryce-bayer-color-filter-inventor-dead-at-83"
+  ],
+  "status": "pending"
+}
