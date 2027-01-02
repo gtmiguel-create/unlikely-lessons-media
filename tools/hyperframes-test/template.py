@@ -262,22 +262,25 @@ def render(d):
     def snd(id_, src, t, vol):
         trk[0] += 1
         return f'<audio id="{id_}" class="clip" src="assets/sfx/{src}.wav" data-start="{round(max(0, t), 3)}" data-volume="{vol}" data-track-index="{trk[0]}"></audio>'
-    sounds = []
-    for k, (st, du) in sc.items():
-        if st > 0:
-            sounds.append(snd(f"wh-{k}", "whoosh", st - .15, .35))
-    sounds += [
-        snd("sq", "squeak", cues["farming"] - .25, .5),
-        snd("drip", "drip", sc["sewers"][0] + .9, .6),
-        snd("pl", "stamp", cues["plague"] + .2, .35),
-        snd("coin1", "coin", cues["cent"] + .1, .7),
-        snd("coins1", "coins", cues["cents"] - .4, .6),
-        snd("stamp1", "stamp", cues["scrapped"] + .15, .9),
-        snd("paper1", "paper", sc["archive"][0] + .5, .6),
-        snd("chime1", "chime", cues["not_always"] - .1, .55),
+    sounds = [
+        snd("far-lesson", "whoosh_far", sc["lesson"][0] - .35, .3),
+        snd("sq", "squeak", cues["farming"] - .25, .45),
+        snd("drip", "drip", sc["sewers"][0] + .9, .5),
+        snd("pl", "stamp", cues["plague"] + .22, .75),
+        snd("coin1", "coin", cues["cent"] + .1, .6),
+        snd("swish1", "swish", cues["tail"] - 1.3, .28),
+        snd("coins1", "coins", cues["cents"] - .4, .5),
+        snd("stamp1", "stamp", cues["scrapped"] + .17, .9),
+        snd("paper1", "paper", sc["archive"][0] + .5, .5),
+        snd("page1", "page", cues["paperwork"], .3),
+        snd("chime1", "chime", cues["not_always"] - .1, .5),
     ]
+    for i in range(4):
+        sounds.append(snd(f"pop-h{i}", "pop", cues["farming"] - .3 + i * .12, .22))
+        sounds.append(snd(f"pop-m{i}", "pop", cues["more_rats"] + i * .12, .2))
     for i in range(6):
-        sounds.append(snd(f"tick{i}", "tick", sc["count"][0] + .6 + i * .45, .35))
+        sounds.append(snd(f"tick{i}", "tick", sc["count"][0] + .6 + i * .45, .3))
+        sounds.append(snd(f"latch{i}", "latch", cues["inspectors"] + .1 + i * .15, .22))
     voice = (f'<audio id="voice" class="clip" src="assets/{d["voice"]}" data-start="0" data-volume="1" data-track-index="4"></audio>'
              if d.get("voice") else "")
 
